@@ -1,0 +1,132 @@
+Risk Management Tools — Page Content
+URL: /risk-management-tools | Primary: "trading risk management tools" | Secondary: "stop-loss", "how to manage trading risk", "negative balance protection", "position sizing" | ~1,350 words | Primary keyword used 5x in body + meta
+Editor note: This is a trust page. Confirm every tool in the table exists on the platform (trailing stop, max open trades, news filter, risk profiles). If a tool does not exist yet, remove that row. Confirm how client money is held (e.g. segregated trust account) with the broker before publishing that line.
+SEO Meta
+Meta Title: Trading Risk Management Tools | Stop-Loss, Limits and Kill Switch | Zephgain
+Meta Description: Explore Zephgain's trading risk management tools: stop-loss, take-profit, daily loss limits, position sizing and a one-click kill switch. Trade with AI, on your terms.
+Hero
+Trading Risk Management Tools: Stay in Control of Every Trade
+Great trading isn't about winning every trade. It's about making sure the losing ones stay small. Zephgain gives you simple, powerful trading risk management tools, and the AI follows them on every single trade.
+Stop-loss and take-profit on every trade
+Daily loss limits that pause trading automatically
+One-click kill switch
+Negative balance protection through our ASIC-licensed broker
+CTA Button:  Start Trading with Built-In Protection
+Section 2 — Why It Matters
+Why Risk Management Matters
+ASIC research shows most retail clients lose money trading CFDs. When ASIC brought in stronger protections such as leverage limits and negative balance protection, aggregate retail losses fell by 91% in the first six months. The lesson is simple: good risk controls make a real difference.
+That is why trading risk management tools are built into Zephgain from the start, not added as an extra.
+Section 3 — Tools Table
+Your Risk Management Toolkit
+Tool
+What it does
+Why it helps
+Stop-loss
+Closes a trade at a set price if it moves against you
+Caps the loss on each trade
+Take-profit
+Closes a trade when your target is reached
+Locks in gains before they disappear
+Trailing stop [confirm]
+Moves your stop-loss up as the price moves in your favour
+Protects profits while letting winners run
+Risk per trade
+Limits how much of your balance each trade can risk
+Stops one bad trade from hurting your account
+Daily loss limit
+Pauses trading once losses hit your set amount
+Prevents a bad day turning into a bad month
+Max open trades
+Caps how many trades run at once
+Avoids overexposure
+Leverage control
+Lets you choose lower leverage than the maximum
+Reduces the size of swings
+News filter [confirm]
+Avoids new trades right before major announcements
+Reduces surprise spikes
+Kill switch
+Stops all automated trading in one click
+Full control, any time
+Section 4 — Position Sizing
+How Position Sizing Works
+Position sizing means deciding how big each trade should be based on how much you're willing to lose. Many traders follow the 1% rule: never risk more than 1% of their balance on a single trade.
+Example
+Value
+Account balance
+AU$1,000
+Risk per trade (1%)
+AU$10
+Distance to stop-loss
+2%
+Position size
+AU$500 (2% of AU$500 = AU$10)
+Zephgain does this maths for you. Set your risk per trade, and the AI sizes every position to match.
+Section 5 — Risk/Reward
+Understanding Risk and Reward
+Every Zephgain trade has a planned risk (to the stop-loss) and a planned reward (to the take-profit). With a 1:2 risk/reward, you aim to make AU$20 for every AU$10 you risk. That means you don't need to win every trade to stay on track, though results are never guaranteed and costs apply.
+Section 6 — Risk Profiles
+Choose a Risk Profile That Fits You
+Not sure where to start? Use one of these example settings as a guide, then adjust with your account manager. [Confirm if presets exist on the platform; otherwise present as examples.]
+Setting
+Conservative
+Balanced
+Active
+Risk per trade
+0.5%
+1%
+2%
+Daily loss limit
+2% of balance
+3% of balance
+5% of balance
+Max open trades
+2
+4
+6
+Leverage
+Low
+Medium
+Higher (within ASIC limits)
+Mode
+Signal mode
+Signal or Automated
+Automated
+Section 7 — Platform Protections
+Protections Built Into Your Account
+ASIC leverage limits: retail leverage is capped, for example 30:1 on major forex pairs, 20:1 on gold, 5:1 on shares and 2:1 on crypto.
+Negative balance protection: you can't lose more than the money in your account.
+Licensed broker: trades and funds are handled by [broker name], AFSL [number].
+Client money held separately: [confirm: funds held in a segregated client trust account].
+Full trade log: see why every trade was opened and how it was managed.
+Learn more about how automation works safely on our Automated Trading page (→ /automated-trading).
+Section 8 — Diversification
+Spread Your Risk
+Don't rely on one market. Crypto, forex, gold and shares often react differently to the same news. Trading a mix, in small sizes, can help smooth out the ups and downs.
+Section 9 — Checklist
+Risk Checklist Before You Switch On Automation
+Stop-loss is set on every trade.
+Risk per trade is 1–2% or less.
+A daily loss limit is in place.
+Leverage is set to a level you understand.
+You know where the kill switch is.
+You'll review results at least once a week.
+Section 10 — Final CTA
+Trade with AI, on Your Terms
+Create a free account and your account manager will help you set up your risk limits before your first trade.
+[Registration Form]
+CTA Button:  Create My Free Account
+Section 11 — FAQ
+Frequently Asked Questions
+What are the most important trading risk management tools?
+A stop-loss, a sensible risk per trade and a daily loss limit. Together, they keep single losses small and stop a bad day from snowballing.
+Can I lose more than I deposit?
+No. Retail clients of ASIC-licensed brokers have negative balance protection, so losses can't go beyond the money in your account.
+Does a stop-loss always close at my exact price?
+Not always. In fast markets or price gaps, a trade can close at a worse price. This is called slippage.
+Can I change my risk settings later?
+Yes. You can update your limits any time from your dashboard, and your account manager can help.
+What is the 1% rule in trading?
+It means never risking more than 1% of your account balance on one trade, so a string of losses doesn't wipe you out.
+Risk Disclosure
+Trading crypto, forex, shares and CFDs involves high risk and may not suit every investor. Most retail clients lose money trading CFDs. You could lose some or all of your deposit. Past performance does not guarantee future results. Zephgain does not provide financial advice. Please read our Disclosure and Terms before trading.

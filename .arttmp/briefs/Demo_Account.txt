@@ -1,0 +1,102 @@
+Demo Account — Page Content
+URL: /demo-account | Primary: "Zephgain demo account" | Secondary: "AI trading demo account", "free trading demo account Australia", "practice trading" | ~1,000 words | Primary keyword used 5x in body + meta
+IMPORTANT editor note: Publish this page ONLY if a demo account really exists on the platform. Confirm the virtual balance amount, how long the demo lasts, whether it needs a deposit, and whether the AI runs on demo. If there is no demo account, do not publish this page and remove all demo mentions from other pages.
+SEO Meta
+Meta Title: Zephgain Demo Account | Practise AI Trading with Virtual Funds
+Meta Description: Try AI trading risk-free with a free Zephgain demo account. Practise with [AU$10,000] in virtual funds, test Signal and Automated mode, then go live when you're ready.
+Hero
+Zephgain Demo Account: Practise AI Trading, Risk-Free
+Want to see how the AI trades before you use real money? A free Zephgain demo account gives you virtual funds, live market prices and the full dashboard, so you can learn at your own pace with nothing to lose.
+[AU$10,000] in virtual funds
+Real-time prices on crypto, forex, gold and shares
+Try Signal mode and Automated mode
+No deposit needed [confirm]
+CTA Button:  Open My Free Demo Account
+Section 2 — Definition (Snippet)
+What Is a Demo Trading Account?
+A demo trading account lets you practise trading with virtual money in real market conditions. Prices, charts and tools work just like a live account, but no real money is at risk. It is the safest way to learn how a platform and its AI work before you invest.
+Section 3
+What You Get with a Zephgain Demo Account
+Feature
+Included
+Virtual balance
+[AU$10,000] [confirm]
+Live market prices
+Yes
+AI signals
+Yes [confirm]
+Automated mode
+Yes [confirm]
+Risk tools (stop-loss, limits, kill switch)
+Yes
+Account manager support
+Yes
+Time limit
+[e.g. 30 days / unlimited — confirm]
+Section 4
+How to Open Your Demo Account
+Fill in the short registration form.
+Confirm your email address.
+Log in and select "Demo" at the top of your dashboard.
+Start practising with your virtual balance.
+Section 5 — Comparison
+Demo Account vs Live Account
+
+Demo account
+Live account
+Money used
+Virtual funds
+Real money (from AU$250)
+Market prices
+Live
+Live
+Profits and losses
+Not real
+Real
+Emotions
+Low pressure
+Real pressure
+Order fills
+Ideal conditions
+Can include slippage
+Best for
+Learning and testing settings
+Trading for real
+Section 6 — Plan
+Make the Most of Your Demo: A 2-Week Plan
+Days
+Focus
+1–3
+Explore the dashboard, read signals and learn each field
+4–7
+Approve trades in Signal mode with a stop-loss on each
+8–10
+Test different risk settings and see how results change
+11–14
+Try Automated mode and practise using the kill switch
+New to trading? Read our AI Trading for Beginners guide (→ /ai-trading-for-beginners) alongside your demo.
+Section 7 — Honesty
+What a Demo Can't Teach You
+A demo is a great place to learn, but it is not the same as live trading. Without real money on the line, it is easier to stay calm. Live trades can also face slippage and costs that a demo may not fully show. When you go live, start small and keep the same settings you tested.
+Section 8
+Ready to Go Live?
+When you feel confident, switch to a live account with a minimum deposit of AU$250. Your account manager can help you carry your demo settings across. Read about our Risk Management Tools (→ /risk-management-tools) before you start.
+Section 9 — Final CTA
+Start Practising Today
+Open a free Zephgain demo account in 2 minutes. No risk, no pressure, just a simple way to see AI trading in action.
+[Registration Form]
+CTA Button:  Open My Free Demo Account
+Section 10 — FAQ
+Frequently Asked Questions
+Is the Zephgain demo account free?
+Yes. The demo account is free and needs no deposit [confirm].
+How long does the demo account last?
+[Confirm: e.g. 30 days, or unlimited while your account is active.]
+Does the AI work the same on demo?
+Yes. The AI uses the same live market data and signals on demo as on a live account [confirm].
+Can I reset my demo balance?
+[Confirm: e.g. Yes, from your dashboard settings.]
+Do demo results guarantee live results?
+No. Live trading involves real money, emotions, slippage and costs, so results can be different.
+Risk Disclosure
+Demo trading uses virtual funds and does not reflect real trading conditions in full. Live trading of crypto, forex, shares and CFDs involves high risk. Most retail clients lose money trading CFDs. You could lose some or all of your deposit. Past performance, including demo results, does not guarantee future results.

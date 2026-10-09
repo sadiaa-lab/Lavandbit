@@ -1,0 +1,12 @@
+# Lavandbit
+User-agent: *
+Allow: /
+
+# /thank-you is deliberately NOT disallowed. Blocking a URL stops a crawler
+# fetching it, which means it never sees the noindex meta tag on the page and
+# the URL can still be indexed from an external link. Letting it be crawled so
+# the noindex is read is the only way the instruction actually takes effect.
+#
+# The same applies to the 404 page, which is served with a real 404 status.
+
+Sitemap: https://lavandbit-au.com/sitemap.xml

@@ -1,0 +1,115 @@
+OPERATOR HOMEPAGE BRIEF - plain text extract
+
+Extracted from Zephgain_AI_Homepage_Content.docx in the project root, which is
+the operator's source document and remains the authoritative version. This
+extract exists only so the brief can be grepped and diffed: .docx is a zip and
+the text inside it is not searchable.
+
+The word Zephgain in the text below is the brief's own brand name. This site
+uses Tallyholden; see the README for which sections and claims were adopted,
+adapted or left out, and why.
+
+The extraction is not part of the build and nothing imports it.
+
+--------------------------------------------------------------------------
+Zephgain AI — Homepage Content
+AI Trading Platform | Australian Market | Lead Generation Homepage
+SEO Meta
+Meta Title: Zephgain AI | AI Trading Platform for Australians, Start from AU$250
+Meta Description: Zephgain is an AI trading platform built for Australians. It scans markets 24/7, shows clear trade signals and runs in your browser, with no app needed. Register free today.
+Hero Section + Registration Form
+Smarter Trading Starts with Zephgain AI
+Sub-heading: An automated trading platform that reads the markets for you: crypto, forex, stocks and commodities. Built for Australians and runs in your browser.
+AI market scanning, 24/7
+Start with AU$250
+No app download needed
+Free registration in under 2 minutes
+Form fields: First Name | Last Name | Email | Phone (+61)
+CTA Button:  Create My Free Account
+Micro-copy under button: Free to register. A dedicated account manager will call you to help set things up.
+Trust Bar
+Australian-focused support · Encrypted data (SSL) · Partnered with regulated brokers* · Demo mode available*
+*Editor note: only keep claims that are true for the platform.
+Section 2
+What Is Zephgain?
+Zephgain is an AI trading platform made for everyday Australians. It uses machine learning to study price charts, news and market trends in real time. Then it turns that data into simple trade signals you can act on, or let run automatically.
+You don't need years of trading experience. You set your budget and risk level, and the AI handles the heavy research work.
+Section 3
+How Zephgain AI Works: 3 Simple Steps
+Step 1: Register Free
+Fill in the short form. It takes less than 2 minutes.
+Step 2: Fund Your Account
+Start with a minimum deposit of AU$250 through a partner broker. Your account manager will guide you.
+Step 3: Trade with AI
+Choose manual signals or automated trading. Set your limits, then track every trade on your dashboard.
+CTA Button:  Start My Free Registration →
+Section 4
+Why Australians Choose Zephgain
+AI That Never Sleeps
+Markets move 24/7. Zephgain scans thousands of data points every second, so you don't miss a move while you sleep or work.
+Built-In Risk Controls
+Set your own stop-loss, take-profit and daily limits. The AI works inside the rules you choose.
+Browser-Based, No App Needed
+Zephgain works on any device through your web browser: desktop, laptop, tablet or phone. Nothing to download.
+Beginner-Friendly Dashboard
+Clean charts, plain-English signals and a simple layout. No confusing jargon.
+Real Human Support
+Every new user gets a dedicated account manager for setup and ongoing help.
+Multi-Asset Access
+Trade crypto, forex, stocks, gold and indices from one account.
+Section 5
+Markets You Can Trade with Zephgain AI
+Market
+Examples
+Crypto
+Bitcoin, Ethereum, Solana
+Forex
+AUD/USD, EUR/USD, GBP/USD
+Stocks
+Tesla, Apple, BHP
+Commodities
+Gold, Silver, Oil
+Indices
+ASX 200, S&P 500, NASDAQ
+Section 6
+Automated Trading or Manual Signals: You Decide
+Automated Mode: The AI opens and closes trades based on your settings. Good for busy people.
+Signal Mode: The AI suggests the trade and you approve it. Good if you want full control.
+You can switch between modes at any time.
+Section 7
+Is Zephgain Safe and Legit?
+We know trust matters. Here is how Zephgain protects you:
+Data security: 256-bit SSL encryption on every page
+Regulated broker partners: your funds are held by the broker, not by Zephgain
+Transparent fees: no hidden charges for registration
+Full control: withdraw or pause trading whenever you want
+Read our full Zephgain Review for an honest breakdown. (Internal link → /zephgain-review)
+Section 8
+Who Is Zephgain For?
+Beginners who want to try trading without learning complex charts
+Busy professionals who can't watch markets all day
+Experienced traders who want faster data and automation
+Australians looking for a local-focused platform with real support
+Section 9 — Final CTA + Repeat Form
+Start Trading in Minutes
+Join Australians using AI to make smarter trading decisions. Registration is free and takes under 2 minutes.
+[Repeat Registration Form]
+CTA Button:  Get Started with Zephgain AI
+Section 10 — FAQ
+Frequently Asked Questions
+What is Zephgain?
+Zephgain is an AI trading platform for Australians. It analyses markets and gives trade signals or runs automated trades.
+Is there a Zephgain app?
+No download is needed. Zephgain runs fully in your web browser on any device.
+How much do I need to start?
+The minimum deposit is AU$250.
+Is Zephgain available in Australia?
+Yes. Zephgain is built for Australian users only.
+Do I need trading experience?
+No. The platform is beginner-friendly, and an account manager helps you get started.
+Can I withdraw my money?
+Yes. You can request a withdrawal from your dashboard at any time.
+Does AI trading guarantee profits?
+No. AI improves speed and analysis, but all trading carries risk. Only trade what you can afford to lose.
+Footer Risk Disclosure
+Trading crypto, forex and CFDs involves high risk and may not suit every investor. You could lose some or all of your deposit. Past performance does not guarantee future results. Zephgain does not provide financial advice. Please read our Disclosure and Terms before trading.

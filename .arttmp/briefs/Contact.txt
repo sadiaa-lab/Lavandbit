@@ -1,0 +1,79 @@
+Contact — Page Content
+URL: /contact | Primary: "contact Zephgain" | Secondary: "Zephgain phone number", "Zephgain support", "Zephgain customer service", "Zephgain complaints" | ~750 words
+Editor note: A contact page is a top trust signal and a second lead form. Use real, checkable details only (phone, email, address, ABN). The "Request a Callback" form is the main lead capture, so keep it short. Confirm whether live chat exists and who handles complaints (Zephgain or the broker).
+SEO Meta
+Meta Title: Contact Zephgain | Phone, Email and Australian Support Team
+Meta Description: Contact Zephgain's Australian support team by phone, email or callback request. Get help with sign-up, deposits, withdrawals or your account.
+Hero
+Contact Zephgain: Talk to a Real Person in Australia
+Questions about getting started, your account or a withdrawal? Our Australian team is here to help. Pick the way that suits you best, and we'll get back to you fast.
+Section 2 — Contact Options
+Ways to Reach Us
+Channel
+Details
+Best for
+Phone
+[+61 phone number]
+Quick questions and account help
+Email
+[support email]
+Documents and detailed questions
+Live chat
+[Confirm: available in dashboard]
+Fast answers while you trade
+Callback request
+Form below
+New users who want a guided start
+Registered address
+[Full address], ABN [number]
+Formal letters
+Support hours: [Mon–Fri, 9am–6pm AEST — confirm]. Messages received after hours are answered the next business day.
+Section 3 — Lead Form
+Request a Free Callback
+Prefer to talk it through? Leave your details and an account manager will call you at a time that suits you.
+Form fields: First Name | Last Name | Email | Phone (+61) | Best time to call (Morning / Afternoon / Evening) | Topic (New account / Existing account / Deposits and withdrawals / Technical help / Report a scam)
+CTA Button:  Request My Callback
+Micro-copy: We'll only use your details to contact you about your enquiry. See our Privacy Policy.
+Section 4
+What Happens After You Contact Us
+We confirm your message by email straight away.
+A team member replies within [1 business day] for email, or calls you at your chosen time.
+We solve it or guide you to the next step, with no pressure and no sales scripts.
+Section 5 — Self Help
+Need a Quick Answer?
+Many common questions are already answered here:
+Sign-up and verification: see our FAQ (→ /faq)
+How the platform works: see How It Works (→ /how-it-works)
+Using Zephgain on your phone: see Zephgain App (→ /zephgain-app)
+Section 6 — Verify Us (Trust)
+How to Know It's Really Zephgain
+Scammers sometimes pretend to be trusted companies. Our team will only contact you from:
+Phone: [official number]
+Email: addresses ending in [@official domain]
+Website: [official domain]
+We will never ask for your password, bank PIN, remote access to your device, or payment in gift cards or crypto to a personal wallet. If something feels wrong, hang up and call us back on our official number.
+Report a Scam Using Our Name
+If someone contacts you pretending to be Zephgain, email [support email] with "Scam report" in the subject line. You can also report it to Scamwatch (scamwatch.gov.au) and contact your bank if you have sent money.
+Section 7 — Complaints (Trust)
+Making a Complaint
+We take every complaint seriously and aim to fix problems quickly and fairly.
+Contact us first: email [complaints email] with your account details and what happened.
+We respond: we acknowledge your complaint within [1 business day] and aim to resolve it within [30 days].
+Still not happy? Complaints about trading or funds held by our partner broker can go to the Australian Financial Complaints Authority (AFCA), a free, independent service: afca.org.au [confirm broker's AFCA membership number].
+Section 8 — Final CTA
+New to Zephgain?
+Registration is free and takes 2 minutes. Your account manager will call you to answer every question before you invest a cent.
+[Registration Form]
+CTA Button:  Create My Free Account
+Section 9 — FAQ
+Frequently Asked Questions
+What is the Zephgain phone number?
+You can call our Australian support team on [official number] during [support hours].
+How fast does Zephgain support reply?
+Emails are answered within [1 business day]. Callback requests are returned at the time you choose.
+Can I visit the Zephgain office?
+Visits are by appointment only. Please email [support email] to arrange one.
+How do I make a complaint about Zephgain?
+Email [complaints email]. If you're not satisfied with our response, you can contact AFCA, Australia's free and independent financial complaints service.
+Risk Disclosure
+Trading crypto, forex, shares and CFDs involves high risk and may not suit every investor. Most retail clients lose money trading CFDs. You could lose some or all of your deposit. Past performance does not guarantee future results. Zephgain does not provide financial advice. Please read our Disclosure and Terms before trading.

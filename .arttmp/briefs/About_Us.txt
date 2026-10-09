@@ -1,0 +1,103 @@
+About Us — Page Content
+URL: /about | Primary: "about Zephgain" | Secondary: "who owns Zephgain", "Zephgain company", "is Zephgain regulated" | ~1,050 words
+Editor note: An About page is the #1 trust page for lead-gen sites. Fill every [bracketed] item with real, checkable details (ABN, address, team names, LinkedIn). Use real team photos, not stock images. If a detail can't be confirmed, remove that line rather than leave it vague.
+SEO Meta
+Meta Title: About Zephgain | The Team Behind Australia's AI Trading Platform
+Meta Description: About Zephgain: who we are, who is behind the platform, how we protect Australian investors and why we built simple, transparent AI trading.
+Hero
+About Zephgain: Making AI Trading Clear and Safe for Australians
+Zephgain is an Australian-focused AI trading platform. We built it for one reason: to give everyday people access to the same kind of data-driven trading tools that big investors use, without the jargon, the hype or the hidden catches.
+CTA Button:  Register Free
+Section 2 — Our Story
+Our Story
+Zephgain started in [year] when [founder name/team] saw a gap in the market. Professional traders had powerful AI tools. Everyday Australians had confusing apps, endless charts and, too often, risky "get rich quick" offers.
+We set out to build something different: a platform that does the heavy research with AI, keeps the investor in control and is honest about risk from day one. Today, Zephgain helps Australians trade crypto, forex, stocks, commodities and indices from one simple, browser-based dashboard.
+Section 3 — Mission
+Our Mission
+To make smart, AI-assisted trading simple, transparent and accessible for every Australian.
+That means a low AU$250 starting point, plain-English signals, clear fees and real people you can talk to.
+Section 4 — Team (E-E-A-T)
+Who Is Behind Zephgain?
+Zephgain is run by a team of traders, data scientists and support specialists. [Add 3–4 team cards below with real photos.]
+Team member
+Role and experience
+[Full name]
+[Founder & CEO — e.g. 10+ years in financial markets] + LinkedIn link
+[Full name]
+[Head of AI / Data Science — background in machine learning]
+[Full name]
+[Head of Compliance — AML/KYC and regulatory experience]
+[Full name]
+[Client Success Lead — manages the account manager team]
+Section 5 — Values
+What We Believe In
+Transparency First
+No hidden fees, no fake promises. We show the risks as clearly as the benefits.
+You Stay in Control
+The AI works for you, inside the limits you set. You can pause, change or withdraw at any time.
+Safety Over Speed
+We would rather grow slowly with happy, well-informed users than fast with surprised ones.
+Real Human Support
+Every user gets a dedicated account manager on Australian hours.
+Section 6 — Safety
+How Zephgain Protects Australian Investors
+Licensed broker partner: your funds are held by [broker name], AFSL [number], not by Zephgain.
+Identity checks (KYC/AML): every account is verified to stop fraud and money laundering.
+Bank-level encryption: 256-bit SSL across the entire platform.
+No pressure selling: our team will never push you to deposit more than you are comfortable with.
+We never ask for passwords, bank PINs or remote access to your device.
+Section 7 — Anti-Scam Stand
+Our Stand Against Investment Scams
+Australians reported $2.18 billion in scam losses in 2025, and investment scams were the biggest category at $837.7 million, according to the ACCC. We take that seriously.
+Fake websites and callers sometimes copy trusted brand names. To stay safe:
+Only use our official website: [zephgain-au.com]
+Only trust emails from [@official domain]
+If in doubt, hang up and call us back on [official phone number]
+Report suspected scams to Scamwatch (scamwatch.gov.au)
+Learn more in our Zephgain Review. (Internal link → /zephgain-review)
+Section 8 — Company Facts
+Zephgain at a Glance
+Detail
+Information
+Company name
+[Registered company name]
+ABN
+[ABN number]
+Registered address
+[Full address]
+Broker partner
+[Broker name, AFSL number]
+Markets
+Crypto, forex, stocks, commodities, indices
+Minimum deposit
+AU$250
+Support hours
+[e.g. Mon–Fri, 9am–6pm AEST]
+Contact
+[email] | [phone]
+Section 9
+Our Promise to You
+We will always tell you the risks before you invest.
+We will never promise guaranteed profits.
+We will make withdrawals simple and clear.
+We will treat your data and money with care.
+Section 10 — Final CTA
+Join Zephgain Today
+See how AI-assisted trading can work for you. Registration is free, takes 2 minutes, and your account manager will guide you from there.
+[Registration Form]
+CTA Button:  Create My Free Account
+Want to see the process first? Read How Zephgain Works. (Internal link → /how-it-works)
+Section 11 — FAQ
+About Zephgain: FAQs
+Who owns Zephgain?
+Zephgain is operated by [registered company name], ABN [number]. Our leadership team is listed on this page.
+Where is Zephgain based?
+Zephgain serves Australian users only. Our registered address is [address].
+Is Zephgain regulated?
+Zephgain is a technology platform. Client funds are held and trades are executed by our partner broker, [broker name], which holds AFSL [number] issued by ASIC.
+How can I contact Zephgain?
+Email [email], call [phone], or use the form on our Contact page.
+Does Zephgain give financial advice?
+No. Zephgain provides AI tools and general information only. Consider speaking with a licensed financial adviser before investing.
+Risk Disclosure
+Trading crypto, forex and CFDs involves high risk and may not suit every investor. You could lose some or all of your deposit. Past performance does not guarantee future results. Zephgain does not provide financial advice. Please read our Disclosure and Terms before trading.

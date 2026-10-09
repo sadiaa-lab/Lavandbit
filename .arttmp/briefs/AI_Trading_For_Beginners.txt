@@ -1,0 +1,128 @@
+AI Trading for Beginners — Guide Page Content
+URL: /ai-trading-for-beginners | Primary: "AI trading for beginners" | Secondary: "how to start AI trading", "best AI trading for beginners Australia", "how much money to start trading" | ~1,500 words | Primary keyword used 5x in body + meta
+Editor note: Step-by-step beginner guide that moves readers from learning to sign-up. Add the author byline and "last updated" date. The position-size examples are simple maths, not advice. Link to /demo-account only if a demo account really exists.
+SEO Meta
+Meta Title: AI Trading for Beginners: A 7-Step Guide for Australians (2026)
+Meta Description: New to AI trading? Learn how to start safely in 7 simple steps: how much money you need, which markets suit beginners, how to set risk limits and the mistakes to avoid.
+Byline: By [Author name], [role] | Last updated [date]
+Hero
+AI Trading for Beginners: How to Start Safely in 7 Steps
+You don't need a finance degree or coding skills to start trading with AI. But you do need a plan. This AI trading for beginners guide walks you through everything a beginner should know, from your first deposit to your first trade, without the hype.
+CTA Button:  Start Free — Register in 2 Minutes
+Section 2 — Quick Answer (Snippet)
+Is AI Trading Good for Beginners?
+Yes, AI trading can be a good starting point for beginners because the AI does the heavy research and follows rules without emotion. The key is to start small, use a stop-loss on every trade, approve trades yourself at first, and choose a licensed platform. AI makes trading easier, but it does not remove risk.
+Section 3 — Roadmap
+Your 7-Step Roadmap to Start AI Trading
+Step 1: Learn the Basics
+Understand a few key terms first: signal, stop-loss, take-profit and leverage. Our What Is AI Trading guide (→ /what-is-ai-trading) explains them in plain English.
+Step 2: Decide How Much You Can Afford to Lose
+Only trade money you could lose without it affecting your bills, savings or lifestyle. On Zephgain, you can start with AU$250.
+Step 3: Choose a Licensed, Transparent Platform
+Check that the broker holds an Australian Financial Services Licence (AFSL) on the ASIC Professional Register, and avoid anyone promising guaranteed profits.
+Step 4: Start in Signal Mode
+Let the AI suggest trades while you approve each one. You'll learn how it thinks before handing over more control.
+Step 5: Set Your Risk Limits
+Set a stop-loss on every trade, a daily loss limit and a small risk per trade. See our Risk Management Tools (→ /risk-management-tools).
+Step 6: Pick 1–2 Markets
+Focus on markets you understand. Spreading across too many markets too soon makes it harder to learn.
+Step 7: Review Weekly, Then Adjust
+Check your results once a week. Talk to your account manager before changing settings or switching to Automated mode.
+Section 4 — Money Maths
+How Much Money Do You Need to Start?
+You can start AI trading on Zephgain with AU$250. Many traders use the "1–2% rule": never risk more than 1–2% of your balance on one trade. Here is what that looks like:
+Account balance
+Risk per trade at 1%
+Risk per trade at 2%
+AU$250
+AU$2.50
+AU$5.00
+AU$500
+AU$5.00
+AU$10.00
+AU$1,000
+AU$10.00
+AU$20.00
+Small risk per trade means a few losses in a row won't wipe out your account, giving you time to learn.
+Section 5 — Markets for Beginners
+Which Markets Suit Beginners?
+Market
+Volatility
+Hours
+Beginner notes
+Major forex (AUD/USD)
+Lower to medium
+24/5
+Steady, lots of learning material
+Gold (XAU/USD)
+Medium
+~24/5
+Popular, reacts to clear news events
+Indices (ASX 200)
+Medium
+Market hours
+Spread risk across many companies
+Shares
+Medium to high
+Market hours
+Watch out for earnings gaps
+Crypto
+High
+24/7
+Big swings, start very small
+Explore each market: AI Forex Trading (→ /ai-forex-trading) | AI Gold Trading (→ /ai-gold-trading) | AI Stock Trading (→ /ai-stock-trading) | AI Crypto Trading (→ /ai-crypto-trading)
+Section 6 — First Week Plan
+Your First Week: A Simple Plan
+Day
+What to do
+Day 1
+Register, verify your ID and meet your account manager
+Day 2
+Explore the dashboard [and demo account, if available]
+Day 3
+Deposit, set your stop-loss, daily limit and risk per trade
+Day 4
+Turn on Signal mode for 1–2 markets
+Day 5
+Approve your first small trade and watch how it is managed
+Day 6–7
+Review every trade: why it opened, how it closed, what you learned
+Section 7 — Mistakes
+7 Beginner Mistakes to Avoid
+Trading money you can't afford to lose.
+Skipping the stop-loss "just this once".
+Using high leverage before you understand it.
+Chasing losses by trading bigger to win it back.
+Switching on full automation on day one.
+Checking every five minutes and reacting emotionally.
+Trusting "signal groups" or "AI bots" that promise guaranteed profits. ASIC has warned about these repeatedly.
+Section 8 — Expectations (Honesty)
+Set Realistic Expectations
+Trading is risky, and ASIC research shows most retail clients lose money trading CFDs. AI can help you stay disciplined and save time, but it can't promise profits. Think of your first months as learning time. Success early on means following your plan and protecting your balance, not making big gains.
+Section 9 — Checklist
+Beginner Checklist Before Your First Trade
+I'm only using money I can afford to lose
+My broker holds an ASIC licence (AFSL)
+I have a stop-loss set
+I'm risking 1–2% or less per trade
+I've set a daily loss limit
+I know how to pause trading
+Section 10 — Final CTA
+Start Your AI Trading Journey Today
+Create your free account in 2 minutes. Your account manager will help you set safe limits and place your first trade with confidence.
+[Registration Form]
+CTA Button:  Create My Free Account
+Section 11 — FAQ
+Frequently Asked Questions
+Can a complete beginner use AI trading?
+Yes. AI trading for beginners works best on platforms built for new traders, like Zephgain, with guided setup, Signal mode and a dedicated account manager.
+What is the best AI trading platform for beginners in Australia?
+Look for an ASIC-licensed broker, a low minimum deposit, simple risk controls, real human support and honest, no-guarantee marketing.
+How much should a beginner invest?
+Only what you can afford to lose. Many beginners start with the AU$250 minimum and grow slowly.
+How long does it take to learn?
+Most people understand the basics in a few weeks, but building good habits takes months. Review your trades weekly.
+Should beginners use automated trading?
+Start with Signal mode so you learn how the AI works, then consider Automated mode once you're comfortable with your settings.
+Risk Disclosure
+This guide is general information only and does not consider your objectives, financial situation or needs. Trading crypto, forex, shares and CFDs involves high risk. Most retail clients lose money trading CFDs. You could lose some or all of your deposit. Past performance does not guarantee future results.

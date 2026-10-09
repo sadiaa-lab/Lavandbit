@@ -1,0 +1,154 @@
+Automated Trading — Page Content
+URL: /automated-trading | Primary: "automated trading platform" | Secondary: "automated trading Australia", "auto trading", "algorithmic trading", "automated trading software" | ~1,500 words | Primary keyword used 5x in body + meta
+Editor note: This page targets non-brand "automated trading" searches and focuses on automation settings and safeguards, so it does not compete with /how-it-works or the market hubs. Confirm every setting in the table exists on the platform (risk per trade, max open trades, news filter, trading hours). Fill every [bracketed] item.
+SEO Meta
+Meta Title: Automated Trading Platform for Australians | Zephgain AI Auto Trading
+Meta Description: Zephgain is an automated trading platform built for Australians. Set your rules, let AI trade crypto, forex and gold 24/7, and stop it any time with one click. Start from AU$250.
+Hero
+The Automated Trading Platform That Works While You Don't
+Big investors stopped clicking "buy" and "sell" by hand years ago. Today, around 85% of share trading volume on the ASX is driven by algorithms, according to ASIC. Zephgain brings that same automation to everyday Australians: you set the rules, the AI does the watching and trading, and you can switch it off with one click.
+Fully automated or semi-automated trading
+Your rules, your limits, every trade
+One-click kill switch
+Start from AU$250
+CTA Button:  Start Automated Trading Free
+Section 2 — Definition (Featured Snippet)
+What Is an Automated Trading Platform?
+An automated trading platform is software that opens, manages and closes trades for you based on set rules. You decide the conditions, such as how much to risk and which markets to trade. The platform then watches the market and places trades automatically when those conditions are met, without you needing to click.
+Section 3 — Market Proof
+The Pros Already Automate. Now You Can Too.
+Fact
+Source
+~85% of ASX equities volume is algorithmic
+ASIC estimate, 2025
+Up to 94% of SPI 200 futures volume is algorithmic
+ASIC estimate, 2025
+Global algorithmic trading market to reach US$42.99bn by 2030
+Grand View Research
+Short-term and retail traders are the fastest-growing segment
+Grand View Research
+Automation is no longer just for hedge funds. With AI, everyday traders can now use the same kind of rule-based, always-on approach.
+Section 4 — Types Compared
+Types of Automated Trading: Compared
+
+Rule-based bot / EA
+Copy trading
+AI automated trading (Zephgain)
+How trades are chosen
+Fixed "if-this-then-that" rules
+Copies another trader
+Machine learning reads live data
+Adapts to the market?
+No, rules stay the same
+Depends on the trader
+Yes, it adjusts as conditions change
+Skill needed
+Setup, sometimes coding
+Picking the right trader
+Low, guided setup
+Your control
+Edit the code or settings
+Limited
+Full risk settings and kill switch
+Main risk
+Rules stop working
+Trader has a bad run
+No AI is right every time
+Section 5 — Trade Lifecycle
+What Happens During an Automated Trade
+You set the rules: markets, risk per trade, daily limits and trading hours.
+The AI finds a setup: it scans prices, trends and news across your chosen markets.
+The trade opens: only if it passes every one of your rules.
+The trade is managed: stop-loss and take-profit are set at entry and can trail as price moves [confirm trailing stop].
+The trade closes and is logged: every result appears on your dashboard with the reason it was opened.
+New to Zephgain? See the full sign-up process on our How It Works page. (Internal link → /how-it-works)
+Section 6 — Settings Table
+Your Automation, Your Rules
+Automation does not mean giving up control. These are the settings you can adjust at any time:
+Setting
+What it controls
+Example
+Risk per trade
+How much of your balance each trade can risk
+1% of balance
+Daily loss limit
+Pauses trading if losses hit a set amount
+Stop after AU$50 loss
+Max open trades
+How many trades can run at once
+3 trades
+Markets
+Which assets the AI can trade
+Gold and AUD/USD only
+Trading hours
+When automation is active
+Overnight only
+Kill switch
+Stops all automated trading instantly
+One click
+Section 7 — Safeguards (Trust)
+Built-In Safeguards on Every Account
+One-click kill switch: stop all automated trading instantly. ASIC now expects brokers and trading firms to have kill switches on their own algorithms by 2028. On Zephgain, you have one from day one.
+Automatic pause: trading stops when your daily loss limit is reached.
+News filter: the AI can avoid opening trades right before major announcements [confirm].
+Leverage within ASIC limits: retail leverage is capped, and negative balance protection applies through our ASIC-licensed broker [broker name, AFSL number].
+Full trade log: see what the AI did and why, so nothing happens in a black box.
+Section 8 — Pros & Cons (Honesty)
+Automated Trading: Pros and Cons
+Pros
+Cons
+Trades 24/7 without you watching
+Losses can happen while you're away
+Removes fear and greed from decisions
+Needs sensible settings to work well
+Reacts in seconds
+Sudden news can still cause slippage
+Follows your rules every time
+Past results don't guarantee future returns
+Saves hours each week
+Not a "set and forget" money machine
+Section 9 — Fit Checklist
+Is Automated Trading Right for You?
+It may suit you if you:
+Have little time to watch markets
+Find it hard to stick to a trading plan
+Want to trade overnight sessions while you sleep
+Are happy to start small and review results weekly
+It may not suit you if you:
+Can't afford to lose the money you deposit
+Expect fixed or guaranteed returns
+Never want to check on your account
+Section 10 — Mistakes
+5 Automated Trading Mistakes to Avoid
+"Set and forget": check your dashboard at least once a week.
+Too much leverage: start low and increase only with experience.
+No daily limit: always set a loss limit before switching automation on.
+Too many markets at once: start with 1–3 markets you understand.
+Believing guaranteed-profit bots: any automated system promising fixed returns is a red flag. See how to spot fakes in our Zephgain Review. (Internal link → /zephgain-review)
+Section 11 — Legal
+Is Automated Trading Legal in Australia?
+Yes. Automated and algorithmic trading is legal in Australia and widely used. Brokers offering CFDs to retail clients must hold an AFSL from ASIC, and ASIC has new rules for how market firms govern their trading algorithms. Always check who holds your funds and what licence they have.
+Section 12 — Final CTA
+Switch On Automated Trading in 3 Steps
+Register free in 2 minutes.
+Fund your account from AU$250.
+Set your rules, switch on Automated mode and let the AI work.
+[Registration Form]
+CTA Button:  Create My Free Account
+Explore markets: AI Crypto Trading (→ /ai-crypto-trading) | AI Forex Trading (→ /ai-forex-trading) | AI Gold Trading (→ /ai-gold-trading)
+Section 13 — FAQ
+Frequently Asked Questions
+Is automated trading profitable?
+It can be, but profit is never guaranteed. Automation helps you trade with discipline and speed, but results depend on market conditions and your settings.
+What is the best automated trading platform in Australia?
+The best automated trading platform for you uses an ASIC-licensed broker, gives you full risk controls and a kill switch, shows clear fees, offers real support and never promises guaranteed profits.
+Can I start automated trading with AU$250?
+Yes. AU$250 is the minimum deposit on Zephgain. Use a small risk per trade so your balance can handle normal ups and downs.
+Is automated trading the same as algorithmic trading?
+They are closely related. Algorithmic trading uses computer rules to place trades. Automated trading is the wider term, and AI trading adds machine learning so the rules can adapt.
+Does automated trading run 24/7?
+Crypto can be traded 24/7. Forex, gold and indices trade around 24 hours on weekdays. You can also limit automation to set hours.
+Can I turn automation off?
+Yes. Use the kill switch to stop all automated trading at once, or switch to Signal mode to approve each trade yourself.
+Risk Disclosure
+Automated trading of crypto, forex and CFDs involves high risk and may not suit every investor. Most retail clients lose money trading CFDs. You could lose some or all of your deposit, including while automation runs without your supervision. Past performance does not guarantee future results. Zephgain does not provide financial advice. Please read our Disclosure and Terms before trading.

@@ -1,0 +1,106 @@
+FAQ — Page Content
+URL: /faq | Primary: "Zephgain FAQ" | Secondary: "Zephgain login", "Zephgain withdrawal", "Zephgain minimum deposit", "Zephgain app" | ~1,650 words, 36 questions in 7 groups
+Editor note: Google removed FAQ rich results from search on 7 May 2026, but FAQPage schema is still valid and helps AI answers (Google AI Overviews, ChatGPT, Perplexity) pick up your content. Add FAQPage schema only for the questions visible on this page. Each answer leads with a direct 1-sentence reply so AI tools can quote it. Do not copy these answers word-for-word onto other pages. Fill every [bracketed] item.
+SEO Meta
+Meta Title: Zephgain FAQ | Deposits, Withdrawals, AI Trading and Safety
+Meta Description: Answers to the most common Zephgain questions: how to sign up, the AU$250 minimum deposit, withdrawals, how the AI trades, fees, tax and staying safe.
+Hero
+Zephgain FAQ: Your Questions, Answered
+Got a question before you start? You'll find clear, honest answers below, grouped by topic. Can't find what you need? Our Australian support team is happy to help.
+Jump to: Getting Started | Account and Verification | Deposits and Withdrawals | AI and Trading | Safety and Regulation | Fees and Tax | Support
+[Optional: search box "Search the FAQ…"]
+CTA Button:  Register Free
+Group 1
+Getting Started
+What is Zephgain?
+Zephgain is a browser-based AI trading platform for Australians. It scans crypto, forex, stock, gold and index markets 24/7 and turns the data into trade signals, which you can approve yourself or let run automatically within your limits.
+Who can join Zephgain?
+Anyone 18 or older who lives in Australia can apply. You'll need a valid photo ID and proof of address to finish verification.
+How do I sign up?
+Fill in the short form on our homepage with your name, email and phone number. It takes about 2 minutes, and an account manager will call you to help with the next steps.
+Do I need trading experience?
+No. Zephgain is designed for beginners. Signal mode lets you approve every trade while you learn, and your account manager can walk you through the dashboard.
+Is there a demo account?
+[Yes/No — confirm. If yes: "Yes. You can practise with virtual funds before trading with real money."]
+Is there a Zephgain app?
+No. There is no app to download. Zephgain works in any web browser on your phone, tablet or computer. Any "Zephgain app" in an app store is not ours.
+Group 2
+Account and Verification
+How do I log in to Zephgain?
+Go to [official domain] and click "Log In" at the top of the page. Use the email and password you set up. Always check the web address before entering your details.
+What documents do I need to verify my account?
+You'll need a photo ID (driver licence or passport) and a proof of address dated in the last 3 months, such as a utility bill or bank statement.
+Why do I need to verify my identity?
+Australian anti-money-laundering (AML/KYC) rules require it. Verification protects your account from fraud and stops criminals from misusing the platform.
+How long does verification take?
+Most accounts are verified within [1–2 business days] once your documents are uploaded.
+Can I have more than one account?
+No. Each person can hold one Zephgain account. This helps us keep every account secure.
+How do I close my account?
+Contact your account manager or email [support email]. We'll help you withdraw any remaining balance before your account is closed.
+Group 3
+Deposits and Withdrawals
+What is the Zephgain minimum deposit?
+The minimum deposit is AU$250. You can start with this amount and add more later only if you choose to.
+How can I deposit money?
+You can deposit by [bank transfer, debit card, credit card — confirm]. All deposits are made in Australian dollars.
+Who holds my money?
+Your funds are held by our partner broker, [broker name], AFSL [number], in your own trading account. Zephgain does not hold client money.
+How do I make a withdrawal?
+Log in, go to your dashboard and click "Withdraw". Enter the amount and confirm. Withdrawals are paid back to the same method you used to deposit.
+How long do Zephgain withdrawals take?
+Withdrawals are usually processed within [X business days]. Your bank may take a little longer to show the funds.
+Are there withdrawal fees?
+[Confirm: "No, Zephgain does not charge withdrawal fees" or list the actual fee.]
+Group 4
+AI and Trading
+How does the AI decide when to trade?
+The AI studies live prices, chart patterns, economic data and news. When it spots a setup that fits your risk settings, it creates a signal. Learn more on our How It Works page (→ /how-it-works).
+What is the difference between Automated and Signal mode?
+In Automated mode, the AI places trades for you within your limits. In Signal mode, you get the trade idea and decide whether to place it. You can switch any time.
+What can I trade?
+Crypto (like Bitcoin and Ethereum), forex pairs (like AUD/USD), stocks, gold and silver, and indices such as the ASX 200. See our AI Crypto Trading (→ /ai-crypto-trading), AI Forex Trading (→ /ai-forex-trading) and AI Gold Trading (→ /ai-gold-trading) pages.
+Can I set my own risk limits?
+Yes. You choose your stop-loss, take-profit, daily limit and which markets the AI can trade.
+Can I stop the AI at any time?
+Yes. One click pauses all automated trading. Open trades stay visible on your dashboard so you can manage them yourself.
+Does Zephgain guarantee profits?
+No. No platform can honestly guarantee profits. AI helps with speed and discipline, but some trades will lose money.
+What leverage does Zephgain use?
+Leverage depends on the asset and follows ASIC limits for retail clients, for example up to 30:1 on major currency pairs and 2:1 on crypto. Lower leverage means lower risk.
+Group 5
+Safety and Regulation
+Is Zephgain legit or a scam?
+Zephgain works with a licensed broker that holds client funds, and we never promise guaranteed returns. We encourage you to check our details yourself. Read the full breakdown in our Zephgain Review (→ /zephgain-review).
+Is Zephgain regulated?
+Zephgain is a technology platform. Trades are placed and funds are held by [broker name], which holds an Australian Financial Services Licence (AFSL [number]) issued by ASIC.
+How is my data protected?
+All data is protected with 256-bit SSL encryption, and your documents are stored securely under Australian privacy law. See our Privacy Policy for details.
+How can I spot a fake Zephgain website or caller?
+Only use [official domain]. We will never ask for your passwords, bank PINs or remote access to your computer, and we never ask for payment in gift cards or crypto to a personal wallet.
+Someone called me claiming to be from Zephgain. What should I do?
+If you're unsure, hang up and call us back on [official phone number]. If you think it was a scam, report it to Scamwatch at scamwatch.gov.au.
+Group 6
+Fees and Tax
+Does it cost anything to join Zephgain?
+No. Registration is free. Trading costs, such as spreads, are charged by the broker on each trade.
+What trading fees will I pay?
+[List actual spreads/commissions, overnight fees and any inactivity fee.] All fees are shown in your dashboard before you trade.
+Do I pay tax on my trading profits?
+Generally, yes. Profits may be taxed as capital gains or income depending on your situation. You can download your trade history [confirm feature] to share with a registered tax agent.
+Group 7
+Support
+How do I contact Zephgain?
+Email [support email], call [phone number], or use the form on our Contact page (→ /contact).
+What are your support hours?
+Our team is available [Mon–Fri, 9am–6pm AEST — confirm].
+What does my account manager do?
+Your account manager helps you set up, explains the dashboard, answers questions and reviews your settings with you. They will never pressure you to deposit more.
+Final CTA
+Still Have a Question?
+Our Australian team is here to help. Contact us any time, or create your free account and your account manager will answer everything on your first call.
+[Registration Form]
+CTA Button:  Create My Free Account
+Or contact support: [email] | [phone]
+Risk Disclosure
+Trading crypto, forex and CFDs involves high risk and may not suit every investor. Most retail clients lose money trading CFDs. You could lose some or all of your deposit. Past performance does not guarantee future results. Zephgain does not provide financial or tax advice. Please read our Disclosure and Terms before trading.

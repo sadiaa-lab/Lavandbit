@@ -1,0 +1,105 @@
+How It Works — Page Content
+URL: /how-it-works | Target: "how does zephgain work", "zephgain how it works", "how AI trading works" | ~1,000 words
+Editor note: Replace every [bracketed] item with real details before publishing. Do not add profit figures or win rates unless they are real and verifiable.
+SEO Meta
+Meta Title: How Does Zephgain Work? AI Trading Explained in 4 Steps
+Meta Description: See how Zephgain works, from free sign-up to your first AI trade. Learn what the AI does, how to set risk limits and how deposits and withdrawals work.
+Hero
+How Does Zephgain Work? AI Trading Made Simple
+Zephgain does the hard part of trading for you: it watches the markets, studies the data and spots possible trades. You stay in control of your money, your limits and every setting. Here is exactly how Zephgain works, step by step.
+CTA Button:  Register Free in 2 Minutes
+Section 2 — The 4 Steps
+Getting Started with Zephgain in 4 Steps
+Step 1: Create Your Free Account
+Fill in the short form with your name, email and Australian phone number. Registration is free and takes under 2 minutes.
+Step 2: Get a Call from Your Account Manager
+A Zephgain account manager will call you, usually within [24 hours]. They will:
+Explain how the platform works
+Ask about your goals and how much risk you are comfortable with
+Help you verify your identity
+Step 3: Fund Your Account
+Deposit a minimum of AU$250 with our partner broker, [broker name]. Your money is held by the broker in your own trading account, not by Zephgain.
+Step 4: Choose a Mode and Start Trading
+Pick Automated mode or Signal mode, set your risk limits, and the AI gets to work. You can track every trade from your dashboard.
+Section 3 — Behind the Scenes
+What the Zephgain AI Does Behind the Scenes
+Here is what happens every time the AI looks for a trade:
+Collects data: live prices, charts, volume and market news from across crypto, forex, stocks and commodities.
+Analyses patterns: machine learning models look for trends, momentum and price patterns.
+Checks your rules: every idea is filtered through your risk limits and chosen markets.
+Creates a signal: a clear buy or sell idea with a suggested entry, stop-loss and take-profit.
+Acts or alerts: in Automated mode it places the trade. In Signal mode it waits for your approval.
+This loop runs 24/7, so the platform keeps watching the markets even when you are not.
+Section 4
+Automated Mode vs Signal Mode
+
+Automated Mode
+Signal Mode
+Who places trades
+The AI, within your limits
+You, after reviewing the signal
+Time needed
+Very little
+A few minutes a day
+Best for
+Busy people and beginners
+People who want full control
+Can you switch?
+Yes, at any time
+Yes, at any time
+Section 5
+You Stay in Control of Risk
+The AI only works inside the rules you set. You can adjust these at any time:
+Stop-loss: closes a trade if the price moves too far against you
+Take-profit: locks in gains when a price target is hit
+Daily limit: caps how much can be traded each day
+Market choice: turn markets on or off, such as crypto only
+Pause button: stop all automated trading with one click
+Section 6
+Your Zephgain Dashboard
+Everything is in one simple, browser-based dashboard. No app download needed.
+Open and closed trades in real time
+Account balance and trade history
+Current AI signals and settings
+Deposit and withdrawal requests
+Section 7
+How Deposits and Withdrawals Work
+Item
+Details
+Minimum deposit
+AU$250
+Deposit methods
+[e.g. bank transfer, debit/credit card]
+Where funds are held
+With [broker name], in your own account
+Withdrawals
+Request any time from your dashboard
+Withdrawal time
+[Add actual timeframe]
+Section 8
+What You Need to Get Started
+Be 18 or older and live in Australia
+A valid photo ID, such as a driver licence or passport
+Proof of address, such as a recent bill or bank statement
+A minimum deposit of AU$250
+A device with a web browser
+Section 9 — Final CTA
+Ready to See How Zephgain Works for You?
+Sign up free, talk to your account manager, and decide if AI trading fits your goals. There is no cost to register.
+[Registration Form]
+CTA Button:  Start My Free Registration
+Want to know more first? Read our full Zephgain Review. (Internal link → /zephgain-review)
+Section 10 — FAQ
+How Zephgain Works: FAQs
+How does Zephgain work?
+Zephgain uses AI to scan markets 24/7 and create trade signals. You either approve each trade yourself or let the platform trade automatically within your limits.
+Do I need trading experience?
+No. The platform is built for beginners, and your account manager helps you set everything up.
+How long does it take to start?
+Registration takes about 2 minutes. Most users are verified and ready to trade within [1–2 business days].
+Can I stop the AI at any time?
+Yes. You can pause automated trading or switch to Signal mode whenever you want.
+Does the AI always make profitable trades?
+No. AI improves speed and analysis, but some trades will lose money. Always set limits and only trade what you can afford to lose.
+Risk Disclosure
+Trading crypto, forex and CFDs involves high risk and may not suit every investor. You could lose some or all of your deposit. Past performance does not guarantee future results. Zephgain does not provide financial advice. Please read our Disclosure and Terms before trading.
