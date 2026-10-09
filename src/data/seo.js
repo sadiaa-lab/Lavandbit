@@ -14,6 +14,7 @@
 // =========================================================
 import faqPage, { FAQ_GROUPS } from './pages/faq.js'
 import { LANDING_PAGES } from './pages/index.js'
+import { FAQ_TEASER } from './home.js'
 import { SITE } from './site.js'
 
 export { SITE }
@@ -29,7 +30,11 @@ const organization = {
   '@id': `${SITE}/#organization`,
   name: 'Lavandbit',
   url: `${SITE}/`,
-  logo: `${SITE}/favicon.svg`,
+  // A raster logo rather than the SVG favicon: the logo a search engine
+  // shows beside a result has to be a square image it can rasterise, and
+  // these are the only two files that ship. The SVG stays first in the
+  // page's <link rel="icon">, which is a different job.
+  logo: `${SITE}/apple-touch-icon.png`,
   description:
     'Lavandbit is a technology platform that combines an AI market engine with automated trade execution for users in Australia.',
   inLanguage: 'en-AU',
@@ -166,7 +171,20 @@ export const seo = {
     robots: 'index, follow, max-image-preview:large, max-snippet:-1',
     canonical: `${SITE}/`,
     ogImageAlt: 'Lavandbit, an AI trading platform built for Australians',
-    schema: [organization, website, service],
+    // The image the hero loads before anything else, so it can be fetched
+    // while the document is still parsing. Homepage only: no other page
+    // shows it, and a preload for an image a page does not use is a wasted
+    // round trip.
+    preloadImage: '/images/lavandbit/hero-market.webp',
+    schema: [
+      organization,
+      website,
+      service,
+      // The seven questions the homepage actually shows, not the full list:
+      // the markup and the visible page have to match, and the full set
+      // lives on /faq where it has its own FAQPage entry.
+      faqPageSchema('home-faq', FAQ_TEASER.title, FAQ_TEASER.items, `${SITE}/`),
+    ],
   },
 
   // Fourteen content pages, each one deriving its meta from its own page
@@ -201,7 +219,7 @@ export const seo = {
   },
 
   terms: {
-    title: 'Terms & Conditions | Lavandbit',
+    title: 'Terms & Conditions | Lavandbit AI Trading',
     description:
       'The rules that cover your use of the Lavandbit website and platform, written in plain English. Read them before you register.',
     keywords: 'Lavandbit terms and conditions, platform terms, user agreement',
@@ -214,7 +232,7 @@ export const seo = {
   },
 
   privacy: {
-    title: 'Privacy Policy | Lavandbit',
+    title: 'Privacy Policy | Lavandbit AI Trading',
     description:
       'What Lavandbit collects, why we collect it, and what we never do with it. Read the policy, then create your free account.',
     keywords: 'Lavandbit privacy policy, data protection, personal information',
@@ -227,7 +245,7 @@ export const seo = {
   },
 
   'risk-disclosure': {
-    title: 'Risk Disclosure | Lavandbit',
+    title: 'Trading Risk Disclosure | Lavandbit Australia',
     description:
       'What trading actually risks, written so it can be understood rather than skipped. Read this before you open an account.',
     keywords: 'trading risk disclosure, Lavandbit risk warning, trading losses',

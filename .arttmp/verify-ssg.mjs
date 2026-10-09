@@ -204,18 +204,32 @@ for (const [route, rel] of Object.entries(OUTPUT)) {
 ok('every route has a distinct title', titles.size === Object.keys(OUTPUT).length, `${titles.size} unique`)
 ok('no two routes share a canonical', canonicals.size === 7, `${canonicals.size}`)
 
-console.log('\n--- no analytics, no third party requests ---')
-// The privacy policy states that this site loads no advertising pixels, no
-// third party analytics and no IP geolocation service, and that the country
-// hint is read from the browser's own timezone. These assertions are what
-// keep that page true. If a tag is ever added at the operator's request, this
-// block and the privacy policy both have to change in the same commit.
+console.log('\n--- third party scripts ---')
+// The operator supplied a Google Analytics tag on 2026-10-09, so the site is
+// no longer third party free and the privacy policy was rewritten in the same
+// commit to say what the tag records. These assertions are what keep that page
+// true: the only external script is the Google tag itself, there is no Tag
+// Manager container, no advertising or session recording host, and the only
+// preconnect is to the host the tag loads from.
 for (const [route, rel] of Object.entries(OUTPUT)) {
   const html = read(rel) ?? ''
-  ok(`${route}: loads no GA4 or Tag Manager`, !/googletagmanager|gtag\/js|G-[A-Z0-9]{8,}/.test(html))
-  ok(`${route}: loads no advertising or analytics host`, !/google-analytics|doubleclick|facebook\.net|hotjar|clarity\.ms/.test(html))
-  ok(`${route}: preconnects to nothing`, !/<link[^>]+rel="(preconnect|dns-prefetch)"/.test(html))
-  ok(`${route}: embeds no third party script`, !/<script[^>]+src="https?:\/\//.test(html))
+  const externalScripts = [...html.matchAll(/<script[^>]+src="(https?:\/\/[^"]+)"/g)].map((m) => m[1])
+  ok(
+    `${route}: the only third party script is the Google tag`,
+    externalScripts.length > 0 && externalScripts.every((src) => src.startsWith('https://www.googletagmanager.com/gtag/js')),
+    externalScripts.join(', '),
+  )
+  ok(`${route}: loads no Tag Manager container`, !/GTM-[A-Z0-9]{4,}/.test(html))
+  ok(
+    `${route}: loads no advertising or session recording host`,
+    !/doubleclick|facebook\.net|hotjar|clarity\.ms|tiktok|linkedin\.com\/px/.test(html),
+  )
+  const preconnects = [...html.matchAll(/<link[^>]+rel="(?:preconnect|dns-prefetch)"[^>]*>/g)].map((m) => m[0])
+  ok(
+    `${route}: preconnects only to the Google tag host`,
+    preconnects.every((tag) => tag.includes('https://www.googletagmanager.com')),
+    preconnects.join(' '),
+  )
 }
 ok(
   'the privacy policy states the site uses no IP geolocation',
@@ -440,8 +454,32 @@ for (const rel of ['index.html', 'contact/index.html']) {
   const host = RELAY_ENDPOINT.replace(/^https?:\/\//, '').split('/')[0]
   ok('the CSP allows the relay host for connect-src', csp.includes(`connect-src 'self' https://${host}`), csp)
   ok('the CSP allows the relay host for form-action', csp.includes(`form-action 'self' https://${host}`), csp)
-  ok('the CSP blocks third party scripts', /script-src 'self'/.test(csp), csp)
   ok('the CSP blocks third party frames', /frame-ancestors 'self'/.test(csp), csp)
+}
+
+// The Google tag and the Search Console verification tag, both supplied by
+// the operator on 2026-10-09. Three things have to hold together, and the
+// failure mode is silent: the tag exists only on the dev server if it sits
+// below the metadata marker, and it is blocked in production if the CSP does
+// not name its host, while every local check still passes.
+{
+  const vercel = JSON.parse(readFileSync(path.join(ROOT, 'vercel.json'), 'utf8'))
+  const csp = vercel.headers
+    .flatMap((h) => h.headers)
+    .find((h) => h.key === 'Content-Security-Policy')?.value ?? ''
+
+  ok('the CSP allows the Google tag script host', csp.includes('script-src') && csp.includes('https://www.googletagmanager.com'), csp)
+  ok(
+    'the CSP allows the Google tag to send its data',
+    csp.includes('connect-src') && csp.includes('https://*.google-analytics.com'),
+    csp,
+  )
+
+  for (const [route, rel] of Object.entries(OUTPUT)) {
+    const html = read(rel) ?? ''
+    ok(`${rel}: carries the Google tag`, html.includes('G-LL1NF2FH3H'))
+    ok(`${rel}: carries the Search Console verification`, html.includes('-ghtPgoeWt3-j2dthD_N0ArOvOe-Q45vA_z31gHd0N0'))
+  }
 }
 
 // And every route in the seo config is actually served by a rewrite.

@@ -99,10 +99,14 @@ export const WHAT_IS = {
     'Runs in your browser, with nothing to download',
   ],
   image: {
-    src: '/images/lavandbit/screen-analysis.webp',
-    width: 1600,
-    height: 760,
-    alt: 'A tablet on a desk showing an open price chart',
+    src: '/images/lavandbit/app-trading.webp',
+    width: 900,
+    height: 761,
+    alt: 'A phone showing a trading screen with a Bitcoin chart and sample figures',
+    // The screen carries figures, so the frame says they are samples. A
+    // picture of prices is read as live prices until something says
+    // otherwise, which is the rule the whole site follows.
+    sample: true,
   },
 }
 
@@ -131,10 +135,11 @@ export const HOW_IT_WORKS = {
   ],
   cta: { label: 'Start My Free Registration', scroll: '#register' },
   image: {
-    src: '/images/lavandbit/trade-anywhere.webp',
-    width: 1100,
-    height: 825,
-    alt: 'Someone checking a trading chart on a laptop and a phone',
+    src: '/images/lavandbit/app-wallet.webp',
+    width: 900,
+    height: 1063,
+    alt: 'A phone showing an account screen with a balance and sample figures',
+    sample: true,
   },
 }
 

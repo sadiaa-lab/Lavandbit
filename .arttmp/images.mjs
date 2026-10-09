@@ -4,6 +4,10 @@ import sharp from 'sharp'
 import { mkdirSync } from 'node:fs'
 
 const SRC = 'C:/Users/tazee/AppData/Local/Temp/lavx/'
+// The operator's own phone mockups, dropped into public/ on 2026-10-09 and
+// moved to .arttmp/source-images/ so they are not served as-is. Named here so
+// they can be re-cut without hunting for the originals.
+const OWN = 'C:/ZeetechProjects/Lavandbit/.arttmp/source-images/'
 const OUT = 'C:/ZeetechProjects/Lavandbit/public/images/lavandbit/'
 mkdirSync(OUT, { recursive: true })
 
@@ -24,6 +28,15 @@ const jobs = [
   ['34482105', 'closing-market', 1600, 900, 78],
 ]
 
+// [source file, output name] - the operator's mockups keep their alpha and
+// are capped at 900px wide.
+const ownJobs = [
+  ['img1.png', 'app-trading'],
+  ['img2.png', 'app-exchange'],
+  ['image3.png', 'app-wallet'],
+  ['img4.png', 'app-dogecoin'],
+]
+
 for (const [id, name, width, height, quality] of jobs) {
   const out = OUT + name + '.webp'
   await sharp(SRC + `pex-${id}.jpg`)
@@ -32,4 +45,11 @@ for (const [id, name, width, height, quality] of jobs) {
     .toFile(out)
   const { size } = await import('node:fs').then((fs) => fs.statSync(out))
   console.log(`${name}.webp  ${width}x${height}  ${(size / 1024).toFixed(0)} KB`)
+}
+
+for (const [src, name] of ownJobs) {
+  const out = OUT + name + '.webp'
+  await sharp(OWN + src).resize(900, null, { withoutEnlargement: true }).webp({ quality: 82, alphaQuality: 90 }).toFile(out)
+  const { size } = await import('node:fs').then((fs) => fs.statSync(out))
+  console.log(`${name}.webp      ${(size / 1024).toFixed(0)} KB`)
 }

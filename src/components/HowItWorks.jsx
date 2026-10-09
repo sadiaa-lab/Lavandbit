@@ -38,7 +38,7 @@ export default function HowItWorks() {
             </div>
           </div>
 
-          <figure className="shot shot--tall how__shot reveal">
+          <figure className="shot shot--app how__shot reveal">
             <img
               src={HOW_IT_WORKS.image.src}
               alt={HOW_IT_WORKS.image.alt}
@@ -47,6 +47,7 @@ export default function HowItWorks() {
               loading="lazy"
               decoding="async"
             />
+            {HOW_IT_WORKS.image.sample ? <span className="shot__chip">Sample screen</span> : null}
           </figure>
         </div>
       </div>

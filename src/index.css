@@ -672,6 +672,50 @@ p { text-wrap: pretty; }
 .shot--tall img { aspect-ratio: 0.8; }
 .shot--wide img { aspect-ratio: 16 / 10; }
 
+/* A framed phone screen. The operator's mockups arrive as cut-outs, so they
+   are centred in a panel rather than cropped to fill a frame, and the figure
+   keeps its own proportions at every width. */
+.shot--app {
+  display: grid;
+  place-items: center;
+  padding: clamp(16px, 2.6vw, 30px);
+  background: linear-gradient(160deg, #23262e 0%, #14161c 54%, #0a0b0f 130%);
+}
+.shot--app::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(420px 300px at 78% 8%, rgba(240, 180, 41, 0.16), transparent 62%);
+  pointer-events: none;
+}
+.shot--app img {
+  /* Fills the frame rather than floating in it: the operator's mockups are
+     the subject of these sections, not a small illustration beside the
+     text. */
+  width: min(100%, 460px);
+  height: auto;
+  position: relative;
+  z-index: 1;
+  filter: drop-shadow(0 34px 60px rgba(0, 0, 0, 0.55));
+}
+/* The figures on a mock screen are samples, and this is what says so. */
+.shot__chip {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  z-index: 2;
+  padding: 5px 12px;
+  border-radius: var(--r-pill);
+  background: rgba(6, 7, 9, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  color: rgba(255, 255, 255, 0.86);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
 /* =========================================================
    What is it
    ========================================================= */
@@ -811,10 +855,28 @@ p { text-wrap: pretty; }
    Markets
    ========================================================= */
 .markets { background: var(--white); }
+/* Six tracks, cards worth two each, so five markets sit as three across the
+   top and two wider ones underneath. Five equal columns made every card
+   narrow enough that the photograph inside it was the smallest thing on the
+   page. */
 .markets__grid {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 14px;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 16px;
+}
+.market-card { grid-column: span 2; }
+/* Exactly five markets: the last two take half the row each, which ends the
+   grid on a full line instead of leaving a gap. A sixth market would fall
+   back to the three across pattern rather than break the row. */
+.markets__grid:has(> .market-card:nth-child(5):last-child) > .market-card:nth-child(4),
+.markets__grid:has(> .market-card:nth-child(5):last-child) > .market-card:nth-child(5) {
+  grid-column: span 3;
+}
+/* The two wider cards take a wider crop, so the photograph grows with the
+   card instead of stretching a 4:3 frame. */
+.markets__grid:has(> .market-card:nth-child(5):last-child) > .market-card:nth-child(4) .market-card__shot,
+.markets__grid:has(> .market-card:nth-child(5):last-child) > .market-card:nth-child(5) .market-card__shot {
+  aspect-ratio: 16 / 9;
 }
 .market-card {
   border: 1px solid var(--line);
@@ -830,9 +892,26 @@ p { text-wrap: pretty; }
 .market-card__body h3 { font-size: 16.5px; font-weight: 650; margin-bottom: 5px; }
 .market-card__body p { font-size: 13.5px; line-height: 1.5; color: var(--muted); }
 
-@media (max-width: 1080px) { .markets__grid { grid-template-columns: repeat(3, 1fr); } }
-@media (max-width: 720px) { .markets__grid { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 420px) { .markets__grid { grid-template-columns: 1fr; } }
+/* Narrower screens drop to plain two-across and then one, and the spans are
+   reset with them - a card told to span two tracks of a two track grid is the
+   whole row, which is how the last card lands here anyway. */
+@media (max-width: 1080px) {
+  .markets__grid { grid-template-columns: repeat(2, 1fr); }
+  /* Both resets carry the same selector the rules above use. A bare
+     `.market-card` here is one class against their four, so it loses and the
+     fifth card went on spanning three tracks of a two track grid. */
+  .market-card,
+  .markets__grid:has(> .market-card:nth-child(5):last-child) > .market-card:nth-child(4),
+  .markets__grid:has(> .market-card:nth-child(5):last-child) > .market-card:nth-child(5) {
+    grid-column: auto;
+  }
+  .markets__grid > .market-card:last-child { grid-column: span 2; }
+  .market-card__shot { aspect-ratio: 16 / 9; }
+}
+@media (max-width: 720px) {
+  .markets__grid { grid-template-columns: 1fr; }
+  .markets__grid > .market-card:last-child { grid-column: auto; }
+}
 
 /* =========================================================
    Modes

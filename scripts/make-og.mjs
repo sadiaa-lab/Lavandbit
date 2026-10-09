@@ -103,6 +103,32 @@ const faviconSvg = `
 </svg>
 `
 
+// An .ico container holding PNG data, which every browser since Vista reads.
+// Two entries, 16 and 32: the small one is what a browser tab actually shows,
+// and rendering it from the same geometry beats letting the browser shrink
+// the 32.
+const icoFrom = (entries) => {
+  const header = Buffer.alloc(6)
+  header.writeUInt16LE(0, 0) // reserved
+  header.writeUInt16LE(1, 2) // type: icon
+  header.writeUInt16LE(entries.length, 4)
+  let offset = 6 + 16 * entries.length
+  const dirs = entries.map(([size, png]) => {
+    const dir = Buffer.alloc(16)
+    dir.writeUInt8(size >= 256 ? 0 : size, 0)
+    dir.writeUInt8(size >= 256 ? 0 : size, 1)
+    dir.writeUInt8(0, 2) // palette size
+    dir.writeUInt8(0, 3) // reserved
+    dir.writeUInt16LE(1, 4) // colour planes
+    dir.writeUInt16LE(32, 6) // bits per pixel
+    dir.writeUInt32LE(png.length, 8)
+    dir.writeUInt32LE(offset, 12)
+    offset += png.length
+    return dir
+  })
+  return Buffer.concat([header, ...dirs, ...entries.map(([, png]) => png)])
+}
+
 const webmanifest = {
   name: 'Lavandbit',
   short_name: 'Lavandbit',
@@ -159,6 +185,18 @@ async function main() {
   const icon = await sharp(Buffer.from(iconSvg)).png({ compressionLevel: 9 }).toBuffer()
   writeFileSync(path.join(OUT, 'apple-touch-icon.png'), icon)
 
+  // The .ico, from the same 32 unit geometry as everything else.
+  const icoPngs = []
+  for (const size of [16, 32]) {
+    const png = await sharp(Buffer.from(faviconSvg), { density: 384 })
+      .resize(size, size)
+      .png({ compressionLevel: 9 })
+      .toBuffer()
+    icoPngs.push([size, png])
+  }
+  const ico = icoFrom(icoPngs)
+  writeFileSync(path.join(OUT, 'favicon.ico'), ico)
+
   // The dimensions are the whole point of a social card, and a silent resize
   // would only show up as a cropped preview on somebody's feed.
   const meta = await sharp(og).metadata()
@@ -167,6 +205,7 @@ async function main() {
   }
 
   console.log(`favicon.svg       written`)
+  console.log(`favicon.ico       written  ${(ico.length / 1024).toFixed(1)} KB`)
   console.log(`site.webmanifest  written`)
   console.log(`og-image.png      ${meta.width}x${meta.height}  ${(og.length / 1024).toFixed(1)} KB`)
   console.log(`apple-touch-icon  ${(icon.length / 1024).toFixed(1)} KB`)

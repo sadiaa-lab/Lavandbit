@@ -32,6 +32,20 @@ export default function Seo({ route }) {
   useEffect(() => {
     const conf = seo[route] || seo['404']
 
+    // The preload has to be added and removed with the route, or a client
+    // side move away from the homepage leaves a preload for an image the new
+    // page does not have. Same field the build writes, so the two agree.
+    document.head.querySelector('link[data-preload-image]')?.remove()
+    if (conf.preloadImage) {
+      const preload = document.createElement('link')
+      preload.rel = 'preload'
+      preload.as = 'image'
+      preload.href = conf.preloadImage
+      preload.fetchPriority = 'high'
+      preload.dataset.preloadImage = 'true'
+      document.head.appendChild(preload)
+    }
+
     let title = document.head.querySelector('title')
     if (!title) {
       title = document.createElement('title')

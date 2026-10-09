@@ -3,10 +3,14 @@
   <head>
     <meta charset="UTF-8" />
 
-    <!-- Favicon, as a data URI so it costs no request. Geometry matches
-         public/favicon.svg and the LogoMark in src/components/Logo.jsx. `#` is
-         written as %23 inside a data URI. -->
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%233A3D46'/><stop offset='0.6' stop-color='%2322242B'/><stop offset='1' stop-color='%230B0C10'/></linearGradient></defs><rect width='32' height='32' rx='10' fill='url(%23g)'/><rect x='9.6' y='8.2' width='4.6' height='15.6' rx='2.3' fill='white'/><rect x='9.6' y='19.6' width='12.2' height='4.2' rx='2.1' fill='white'/><path d='M21.9 7.2 25.3 10.6 21.9 14 18.5 10.6Z' fill='%23F0B429'/></svg>" />
+    <!-- The full icon set. favicon.ico is what a crawler and an older browser
+         ask for when nothing else tells them what to use; the SVG is what
+         everything modern picks; the touch icon is what iOS uses when the
+         site is saved to a home screen. All three carry the same geometry as
+         the LogoMark in src/components/Logo.jsx, and scripts/make-og.mjs
+         regenerates them together. -->
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
     <meta name="theme-color" content="#060709" />
@@ -18,9 +22,34 @@
          stays visible. -->
     <script>document.documentElement.classList.add('js')</script>
 
-    <!-- No preconnect and no dns-prefetch: this site makes no third party
-         requests. The privacy policy says so, and a preconnect here would
-         start a connection to a host we claim never to contact. -->
+    <!-- The three faces, fetched while the document is still parsing rather
+         than after the CSS has been read and the first text laid out. They
+         are self hosted, so this opens no connection the privacy policy does
+         not already account for. -->
+    <link rel="preload" href="/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin />
+
+    <!-- Google Analytics is the only third party host this site contacts, and
+         the privacy policy says so in section 3. The preconnect is here
+         because the tag below now loads from that host on every page. -->
+    <link rel="preconnect" href="https://www.googletagmanager.com" />
+
+    <!-- Google tag (gtag.js), supplied by the operator on 2026-10-09, and the
+         Search Console verification tag.
+
+         Both sit ABOVE the "Primary metadata" marker on purpose. The build
+         replaces everything below that marker per route, so a tag placed
+         under it would exist on the dev server and ship nowhere. -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LL1NF2FH3H"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-LL1NF2FH3H');
+    </script>
+    <meta name="google-site-verification" content="-ghtPgoeWt3-j2dthD_N0ArOvOe-Q45vA_z31gHd0N0" />
 
     <!-- Primary metadata. Homepage defaults; <Seo/> updates them per route at
          runtime, and scripts/build.mjs replaces everything from this line down

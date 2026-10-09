@@ -233,7 +233,7 @@ export const FAQ = {
         },
         {
           q: 'Do You Use Cookies Or Tracking On This Site?',
-          a: 'This site doesn’t load advertising pixels or third party analytics. Your country is guessed from your own browser settings to pre fill the phone field, and nothing about that leaves your device.',
+          a: 'We use Google Analytics to count visits and see which pages are read. There are no advertising pixels and no social media trackers. Your country is guessed from your own browser settings to pre fill the phone field, and nothing about that leaves your device.',
         },
         {
           q: 'How Do I Ask You To Delete My Details?',
@@ -357,7 +357,9 @@ export const TERMS = {
 // This page describes what this site really does. It is written to match:
 //   * one JSON POST to the registration relay on sign up, which adds the
 //     visitor's IP server side,
-//   * no analytics, no advertising pixels, no IP geolocation service,
+//   * Google Analytics (GA4, G-LL1NF2FH3H) supplied by the operator on
+//     2026-10-09. It is the ONLY third party script on the site: no
+//     advertising pixels, no social trackers, no IP geolocation service,
 //   * the phone country hint coming from the browser's own timezone.
 // If any of that changes, this page changes with it.
 // ---------------------------------------------------------
@@ -367,13 +369,13 @@ export const PRIVACY = {
     title: 'Privacy Policy',
     lead: 'What we collect, why we collect it, and what we do not do with it.',
   },
-  updated: 'Last updated 8 October 2026',
+  updated: 'Last updated 9 October 2026',
   sections: [
     {
       title: '1. The Short Version',
       body: [
         'We collect the details you type into the registration form, and the standard technical information any website receives when you visit it. We use them to set up your account and to contact you about it.',
-        'We do not sell your information. We do not run advertising pixels or third party analytics on this site.',
+        'We do not sell your information. We do not run advertising pixels. The only analytics on this site is Google Analytics, and it is described in section 3.',
       ],
     },
     {
@@ -388,14 +390,16 @@ export const PRIVACY = {
       body: [
         'When you submit the form, our registration service receives the request along with the IP address it came from. That IP address is added by the service itself, not read or sent by your browser.',
         'The service records it for security and to prevent the same form being submitted over and over. We do not use it to build a profile of you.',
+        'This site also uses Google Analytics, which is run by Google. It records which pages you visit, how long you spend on them, roughly where in the world you are, and the kind of device and browser you used. Google receives your IP address as part of that, and handles it under Google’s own privacy policy.',
+        'We use those figures to see which pages are worth keeping and which need rewriting. We do not use them to identify anyone, and the advertising features and data sharing options in Google Analytics are switched off.',
       ],
     },
     {
       title: '4. What This Site Does Not Do',
       body: [
-        'This site does not load advertising pixels, social media trackers or third party analytics scripts.',
+        'This site does not load advertising pixels, and it does not load social media trackers.',
         'This site does not use an IP geolocation service. The country shown next to the phone field is guessed from your browser’s own timezone setting, inside your browser, and that guess is never sent anywhere.',
-        'This site does not set advertising cookies.',
+        'This site does not set advertising cookies. The only cookies are the ones Google Analytics sets, and they are used to tell a returning visit from a new one.',
       ],
     },
     {
@@ -405,6 +409,7 @@ export const PRIVACY = {
         'To contact you about your account and what happens next.',
         'To meet our legal and regulatory obligations where they apply.',
         'To keep the platform secure and to detect misuse of the registration form.',
+        'To understand which pages are read and which are not, using the analytics described above.',
       ],
     },
     {
@@ -472,6 +477,10 @@ export const RISK_DISCLOSURE = {
       text: 'Prices can jump between the level you expected and the level you get. Trading can be suspended. In fast markets, the order you placed may not be the order you receive.',
     },
     {
+      title: 'You May Be Asked To Top Up',
+      text: 'If the market moves against a leveraged position, you can be asked to add money to keep it open. If you cannot or will not, the position can be closed at a loss you did not choose. That request arrives when the market is already moving against you, which is why the limits people set in calm moments matter most.',
+    },
+    {
       title: 'Not Suitable For Everyone',
       text: 'Trading is not a suitable activity for everyone. If you are unsure whether it suits your situation, speak to someone qualified to advise you on it.',
     },
@@ -482,6 +491,14 @@ export const RISK_DISCLOSURE = {
       body: [
         'Only trade with money you can afford to lose. Never fund an account with borrowed money, with your rent, or with money you need for anything else in your life.',
         'Think about what losing that money would actually mean for you, and be honest with yourself about the answer.',
+        'Start with the smallest amount you would be comfortable losing completely, and only add more once you have seen what a losing run feels like. The first deposit is not a test of the platform. It is a test of how you handle a red number.',
+      ],
+    },
+    {
+      title: 'Costs Apply Whether You Win Or Lose',
+      body: [
+        'Every trade carries a cost, whether the market moves your way or not. Those costs are small one at a time and they add up over a month of trading, and they are charged on losing trades exactly as they are on winning ones.',
+        'Before you deposit, read the terms of the account you are opening and make sure you understand what each trade costs you. If anything there is unclear, ask before you fund the account rather than after.',
       ],
     },
     {

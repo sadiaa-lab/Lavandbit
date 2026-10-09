@@ -48,6 +48,14 @@ const OUTPUT = Object.fromEntries(
 // page that asks not to be shared.
 function headMeta(conf) {
   const lines = []
+  // The above-the-fold image, fetched while the document is still parsing.
+  // Only the routes whose config asks for it, so no page preloads an image it
+  // does not show.
+  if (conf.preloadImage) {
+    lines.push(
+      `    <link rel="preload" as="image" href="${escAttr(conf.preloadImage)}" fetchpriority="high" />`,
+    )
+  }
   lines.push(`    <title>${escText(conf.title)}</title>`)
   lines.push(`    <meta name="description" content="${escAttr(conf.description)}" />`)
   if (conf.keywords) lines.push(`    <meta name="keywords" content="${escAttr(conf.keywords)}" />`)
