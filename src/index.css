@@ -77,7 +77,11 @@
 
   --ink: #14161A;
   --body: #43474F;
-  --muted: #6B7078;
+  /* 5.96:1 on white and 5.37:1 on the cream band. The previous #6B7078
+     measured 4.49:1 on the band, a hair under the 4.5 line, which Lighthouse
+     caught on the modes note and this suite did not because it only checked
+     white, surface and the lightest tint. */
+  --muted: #5F646C;
   --line: #E7E2D6;
   /* Decorative edges: card outlines, dividers, mock UI chrome. These are
      separators, not the only thing identifying a control, so they can stay

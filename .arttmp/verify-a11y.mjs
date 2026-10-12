@@ -125,6 +125,9 @@ async function main() {
       // --grad-soft ramp, so its darkest end (--primary-lightest) is the
       // strict case for anything measured against a wash.
       white: v('--white'), surface: v('--surface'), primaryLightest: v('--primary-lightest'),
+      // The cream section wash. Named wash, not band: band is already taken
+      // further down for the risk band's dark surface and the two collide.
+      wash: v('--band'),
       ink: v('--ink'), body: v('--body'), muted: v('--muted'),
       // The brand in the steps text actually uses it: primary for links and
       // badges, primary-light for eyebrows and step markers, primary-dark for
@@ -170,6 +173,9 @@ async function main() {
       ['ink', 'white', 4.5], ['ink', 'surface', 4.5], ['ink', 'primaryLightest', 4.5],
       ['body', 'white', 4.5], ['body', 'surface', 4.5], ['body', 'primaryLightest', 4.5],
       ['muted', 'white', 4.5], ['muted', 'surface', 4.5], ['muted', 'primaryLightest', 4.5],
+      // The cream wash is where muted text sits on the homepage. It was not
+      // in this list, and that is exactly where the ratio slipped under 4.5.
+      ['muted', 'wash', 4.5],
       // The brand as text: links, eyebrows, step numbers, badges, the
       // reassurance lines.
       ['primary', 'white', 4.5], ['primary', 'surface', 4.5], ['primary', 'primaryLightest', 4.5],

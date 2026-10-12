@@ -215,9 +215,21 @@ for (const [route, rel] of Object.entries(OUTPUT)) {
   const html = read(rel) ?? ''
   const externalScripts = [...html.matchAll(/<script[^>]+src="(https?:\/\/[^"]+)"/g)].map((m) => m[1])
   ok(
-    `${route}: the only third party script is the Google tag`,
-    externalScripts.length > 0 && externalScripts.every((src) => src.startsWith('https://www.googletagmanager.com/gtag/js')),
+    `${route}: no third party script is fetched during the first paint`,
+    externalScripts.length === 0,
     externalScripts.join(', '),
+  )
+  // The tag script is injected after load, so the ID appearing in the markup
+  // is what proves the tag is still wired.
+  ok(`${route}: still carries the Google tag id`, html.includes('G-LL1NF2FH3H'))
+  ok(
+    `${route}: the tag is the only third party host referenced`,
+    !/https?:\/\/(?!www\.googletagmanager\.com)[a-z0-9.-]+\//.test(
+      (html.match(/https?:\/\/[a-z0-9.-]+/gi) ?? [])
+        .filter((h) => !/schema\.org|w3\.org|lavandbit-au\.com|meridianc-au\.com/.test(h))
+        .join(' '),
+    ),
+    (html.match(/https?:\/\/[a-z0-9.-]+/gi) ?? []).join(' '),
   )
   ok(`${route}: loads no Tag Manager container`, !/GTM-[A-Z0-9]{4,}/.test(html))
   ok(
