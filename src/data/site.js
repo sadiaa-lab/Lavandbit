@@ -45,10 +45,10 @@ export const NAV = [
 export const FOOTER = {
   blurb:
     'Lavandbit is an AI trading platform built for Australian traders. Set your rules once, let the engine watch the markets, and stay in control of every trade.',
-  // Every footer column now lists pages and nothing else. Trading Modes,
-  // Markets and Create Free Account were taken out at the operator's request
-  // on 2026-10-12: the chrome is a route to the pages, and the buttons that
-  // ask for a sign up live on the pages themselves.
+  // Every footer column lists pages and nothing else. Trading Modes, Markets
+  // and Create Free Account came out at the operator's request on 2026-10-12.
+  // How It Works moved up into Learn, and the legal pages replaced the
+  // Platform column, so the set is now three columns of three.
   columns: [
     {
       title: 'Company',
@@ -59,29 +59,26 @@ export const FOOTER = {
       ],
     },
     {
-      title: 'Platform',
+      title: 'Learn',
       links: [
-        // The real page rather than the homepage section, now that one
-        // exists: it carries the detail the section only summarises, and a
-        // link that lands on a page is worth more than a link that scrolls.
         { label: 'How It Works', href: '/how-it-works' },
+        { label: 'Why Invest', href: '/why-invest' },
+        { label: 'Is Lavandbit Legit?', href: '/review' },
       ],
     },
     {
-      title: 'Learn',
+      title: 'Legal',
       links: [
-        { label: 'Why Invest', href: '/why-invest' },
-        { label: 'Is Lavandbit Legit?', href: '/review' },
+        { label: 'Terms & Conditions', href: '/terms' },
+        { label: 'Privacy Policy', href: '/privacy' },
         { label: 'Risk Disclosure', href: '/risk-disclosure' },
       ],
     },
   ],
-  // Three links, so they sit on the copyright line rather than in a column.
-  legal: [
-    { label: 'Terms & Conditions', href: '/terms' },
-    { label: 'Privacy Policy', href: '/privacy' },
-    { label: 'Risk Disclosure', href: '/risk-disclosure' },
-  ],
+  // Empty on purpose: the legal links are a column of their own now, and they
+  // used to sit on the copyright line as well. The Footer renders no legal
+  // nav at all when this is empty, so nothing is listed twice.
+  legal: [],
   // Sits above the copyright on every page. Short enough to be read, which is
   // the point: a risk warning nobody finishes is not a warning.
   //

@@ -53,19 +53,21 @@ export default function Footer() {
           <p>
             {FOOTER.copyright} <span className="site-footer__domain">lavandbit-au.com</span>
           </p>
-          {/* The legal links sit on the copyright line rather than in a column
-              of their own. They are three links, which is a row, not a
-              column, and putting them here keeps the footer grid to the four
-              groups that actually have something in them. */}
-          <nav aria-label="Legal">
-            <ul className="site-footer__legal">
-              {FOOTER.legal.map((link) => (
-                <li key={link.href}>
-                  <a href={link.href}>{link.label}</a>
-                </li>
-              ))}
-            </ul>
-          </nav>
+          {/* The legal links moved into a column of their own, which leaves
+              this row holding one line. The list stays a list for the day a
+              link comes back to it, and renders only when it has something
+              in it. */}
+          {FOOTER.legal.length ? (
+            <nav aria-label="Legal">
+              <ul className="site-footer__legal">
+                {FOOTER.legal.map((link) => (
+                  <li key={link.href}>
+                    <a href={link.href}>{link.label}</a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          ) : null}
         </div>
       </div>
     </footer>

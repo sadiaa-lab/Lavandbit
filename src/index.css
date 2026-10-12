@@ -1437,10 +1437,13 @@ p { text-wrap: pretty; }
 .risk-note svg { flex-shrink: 0; color: #FFB199; margin-top: 2px; }
 .risk-note p { font-size: 13.5px; line-height: 1.65; color: rgba(255, 255, 255, 0.74); }
 
+/* Centred, because the legal links moved out of this row and it now holds a
+   single line. With a second child it goes back to space-between. */
 .site-footer__bottom {
   display: flex;
   flex-wrap: wrap;
-  justify-content: space-between;
+  justify-content: center;
+  text-align: center;
   gap: 12px;
   margin-top: 26px;
   padding-top: 22px;
@@ -1448,6 +1451,7 @@ p { text-wrap: pretty; }
   font-size: 13px;
   color: rgba(255, 255, 255, 0.5);
 }
+.site-footer__bottom:has(nav) { justify-content: space-between; text-align: left; }
 .site-footer__legal { display: flex; flex-wrap: wrap; gap: 0 22px; }
 .site-footer__legal a {
   display: block;
