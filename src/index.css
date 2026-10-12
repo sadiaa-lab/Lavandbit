@@ -1629,12 +1629,15 @@ p { text-wrap: pretty; }
   .lp-steps--wide > .lp-step:last-child:nth-child(3n + 1) { grid-column: span 3; }
 }
 @media (max-width: 960px) {
-  .lp-steps--3, .lp-steps--wide, .lp-cards--wide { grid-template-columns: repeat(2, 1fr); }
+  .lp-steps--3, .lp-steps--wide { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 620px) {
-  .lp-steps--2, .lp-steps--3, .lp-steps--4, .lp-steps--wide,
-  .lp-cards--wide { grid-template-columns: 1fr; }
+  .lp-steps--2, .lp-steps--3, .lp-steps--4, .lp-steps--wide { grid-template-columns: 1fr; }
 }
+/* The cards versions live with the card base rules below, not here. A media
+   query adds no specificity, so a rule written before the base declaration it
+   is meant to override loses to it - which is why five cards stayed three
+   across on a 390px screen until this moved. */
 
 /* --- Table --- */
 .lp-table {
@@ -1702,6 +1705,11 @@ p { text-wrap: pretty; }
 .lp-cards--3 { grid-template-columns: repeat(3, 1fr); }
 .lp-cards--4 { grid-template-columns: repeat(4, 1fr); }
 .lp-cards--wide { grid-template-columns: repeat(3, 1fr); }
+/* Declared here, after the base rule above, for the reason in the steps
+   block: the same breakpoints written before this line would lose to it and
+   five cards stayed three across on a phone. */
+@media (max-width: 960px) { .lp-cards--wide { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 620px) { .lp-cards--wide { grid-template-columns: 1fr; } }
 .lp-card {
   padding: 24px;
   border: 1px solid var(--line);

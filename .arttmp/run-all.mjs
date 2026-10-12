@@ -101,6 +101,7 @@ async function main() {
   // reads as a broken site rather than a broken suite.
   run('verify-ssg.mjs - prerendered output, head tags, structured data', ['.arttmp/verify-ssg.mjs'])
   run('verify-seo.mjs - titles, descriptions, canonicals, sitemap, robots', ['.arttmp/verify-seo.mjs'])
+  run('verify-domain.mjs - apex host, no orphans, icons, page weight', ['.arttmp/verify-domain.mjs'])
   run('verify-copy.mjs - the writing rules the brief sets', ['.arttmp/verify-copy.mjs'])
 
   // Everything from here on needs the served build.

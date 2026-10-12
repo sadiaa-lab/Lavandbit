@@ -10,6 +10,7 @@ import { spawn } from 'node:child_process'
 import { mkdtempSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import path from 'node:path'
+import { ALL_ROUTES } from '../src/routes.js'
 
 const CHROME = 'C:/Program Files/Google/Chrome/Application/chrome.exe'
 // The sibling copies of this script all ask for 9390, and on this machine
@@ -30,7 +31,11 @@ const WIDTHS = [
   { w: 1024, label: 'small laptop' },
 ]
 
-const ROUTES = ['/', '/about', '/contact', '/faq', '/privacy']
+// Derived from the route list, not written out. This was a hand kept array of
+// five routes and it stayed at five while the site grew past ten, so the
+// pages added since had never been checked at any width. A route now cannot
+// be built and not looked at.
+const ROUTES = ALL_ROUTES.filter((r) => r !== '404').map((r) => (r === 'home' ? '/' : `/${r}`))
 
 const wait = (ms) => new Promise((r) => setTimeout(r, ms))
 
@@ -166,7 +171,13 @@ async function main() {
         // "Market" and "Examples" for each cell. Clipping is the technique for
         // hiding something from sight while keeping it in the accessibility
         // tree, so it is expected to register here.
-        const CLIPS_ON_PURPOSE = '.sr-only, .hp, .skip-link, .mobile-nav[hidden], .markets-table thead, .hero__art, .tape'
+        // .lp-table thead belongs on this list for the same reason
+        // .markets-table thead does: below 700px the table becomes blocks and
+        // the header row is hidden from sight rather than removed, so a
+        // screen reader still announces the column names. The landing pages
+        // use the lp- class and the content pages did not exist in this suite
+        // until the route list was derived from routes.js.
+        const CLIPS_ON_PURPOSE = '.sr-only, .hp, .skip-link, .mobile-nav[hidden], .markets-table thead, .lp-table thead, .hero__art, .tape'
         const clipped = []
         for (const el of document.querySelectorAll('body *')) {
           if (!visible(el)) continue
@@ -192,7 +203,15 @@ async function main() {
         // report coordinates outside the viewport by design, and the band's
         // overflow:hidden is what keeps them off the screen. The horizontal
         // overflow check in shots.mjs covers the page itself.
-        const SKIP_OFFSCREEN = '.sr-only, .hp, .skip-link, .mobile-nav[hidden], .hero__art, .tape'
+        // .page-hero__mark is the faint watermark on an inner page hero. It
+        // is pinned to the right edge and deliberately runs past it, and the
+        // band's overflow:hidden is what keeps it off the screen - the same
+        // arrangement as .hero__art above.
+        // A table header hidden with the visually-hidden pattern is a 1px box
+        // with overflow hidden, and the row inside it still lays out at its
+        // natural width. Nothing renders past the edge; only the rect does.
+        const SKIP_OFFSCREEN =
+          '.sr-only, .hp, .skip-link, .mobile-nav[hidden], .hero__art, .tape, .page-hero__mark, .lp-table thead, .markets-table thead'
         for (const el of document.querySelectorAll('body *')) {
           const cs = getComputedStyle(el)
           if (cs.display === 'none' || cs.visibility === 'hidden') continue
