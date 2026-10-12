@@ -855,28 +855,13 @@ p { text-wrap: pretty; }
    Markets
    ========================================================= */
 .markets { background: var(--white); }
-/* Six tracks, cards worth two each, so five markets sit as three across the
-   top and two wider ones underneath. Five equal columns made every card
-   narrow enough that the photograph inside it was the smallest thing on the
-   page. */
+/* Five markets, five columns, one row - the shape the operator asked for
+   back after a pass where the cards were made bigger by stacking them
+   three over two. */
 .markets__grid {
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
-  gap: 16px;
-}
-.market-card { grid-column: span 2; }
-/* Exactly five markets: the last two take half the row each, which ends the
-   grid on a full line instead of leaving a gap. A sixth market would fall
-   back to the three across pattern rather than break the row. */
-.markets__grid:has(> .market-card:nth-child(5):last-child) > .market-card:nth-child(4),
-.markets__grid:has(> .market-card:nth-child(5):last-child) > .market-card:nth-child(5) {
-  grid-column: span 3;
-}
-/* The two wider cards take a wider crop, so the photograph grows with the
-   card instead of stretching a 4:3 frame. */
-.markets__grid:has(> .market-card:nth-child(5):last-child) > .market-card:nth-child(4) .market-card__shot,
-.markets__grid:has(> .market-card:nth-child(5):last-child) > .market-card:nth-child(5) .market-card__shot {
-  aspect-ratio: 16 / 9;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 14px;
 }
 .market-card {
   border: 1px solid var(--line);
@@ -892,26 +877,11 @@ p { text-wrap: pretty; }
 .market-card__body h3 { font-size: 16.5px; font-weight: 650; margin-bottom: 5px; }
 .market-card__body p { font-size: 13.5px; line-height: 1.5; color: var(--muted); }
 
-/* Narrower screens drop to plain two-across and then one, and the spans are
-   reset with them - a card told to span two tracks of a two track grid is the
-   whole row, which is how the last card lands here anyway. */
-@media (max-width: 1080px) {
-  .markets__grid { grid-template-columns: repeat(2, 1fr); }
-  /* Both resets carry the same selector the rules above use. A bare
-     `.market-card` here is one class against their four, so it loses and the
-     fifth card went on spanning three tracks of a two track grid. */
-  .market-card,
-  .markets__grid:has(> .market-card:nth-child(5):last-child) > .market-card:nth-child(4),
-  .markets__grid:has(> .market-card:nth-child(5):last-child) > .market-card:nth-child(5) {
-    grid-column: auto;
-  }
-  .markets__grid > .market-card:last-child { grid-column: span 2; }
-  .market-card__shot { aspect-ratio: 16 / 9; }
-}
-@media (max-width: 720px) {
-  .markets__grid { grid-template-columns: 1fr; }
-  .markets__grid > .market-card:last-child { grid-column: auto; }
-}
+/* Narrower screens take the row down in steps: five across, then three, then
+   two, then one. */
+@media (max-width: 1080px) { .markets__grid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 720px) { .markets__grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 420px) { .markets__grid { grid-template-columns: 1fr; } }
 
 /* =========================================================
    Modes
@@ -1673,6 +1643,15 @@ p { text-wrap: pretty; }
   background: var(--white);
   overflow: hidden;
 }
+/* The caption under a table. Full width and quiet: it used to borrow the two
+   column `lp-note` layout and wrapped every few words in its narrow column. */
+.lp-table-note {
+  margin-top: 16px;
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--muted);
+  max-width: 78ch;
+}
 .lp-table table { width: 100%; border-collapse: collapse; }
 .lp-table thead th {
   padding: 15px 22px;
@@ -1829,7 +1808,11 @@ p { text-wrap: pretty; }
   align-items: center;
 }
 .lp-split--left { grid-template-columns: minmax(0, 0.55fr) minmax(0, 1.45fr); }
-.lp-split--left .lp-split__media { order: -1; }
+/* The stand in is a different element from the photograph, and it used to be
+   left out of this rule: a flipped section with a mark and no image put the
+   body in the narrow column and blew the mark panel up to the wide one. */
+.lp-split--left .lp-split__media,
+.lp-split--left .lp-split__mark { order: -1; }
 .lp-split__body { min-width: 0; }
 .lp-split__media {
   margin: 0;

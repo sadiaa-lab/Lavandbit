@@ -486,8 +486,25 @@ for (const rel of ['index.html', 'contact/index.html']) {
 {
   const vercel = JSON.parse(readFileSync(path.join(ROOT, 'vercel.json'), 'utf8'))
   const rewritten = new Set(vercel.rewrites.map((r) => r.source))
-  for (const route of ['/about', '/contact', '/faq', '/terms', '/privacy', '/risk-disclosure', '/thank-you']) {
+  for (const route of [
+    '/about',
+    '/how-it-works',
+    '/review',
+    '/why-invest',
+    '/contact',
+    '/faq',
+    '/terms',
+    '/privacy',
+    '/risk-disclosure',
+    '/thank-you',
+  ]) {
     ok(`vercel rewrites ${route}`, rewritten.has(route))
+  }
+  // A route that is both redirected away and rewritten would 301 before the
+  // rewrite ever ran, which is how a live page ends up unreachable.
+  const redirected = new Set(vercel.redirects.map((r) => r.source))
+  for (const route of ['/about', '/how-it-works', '/review', '/why-invest', '/contact', '/faq']) {
+    ok(`${route} is not also redirected away`, !redirected.has(route))
   }
 }
 

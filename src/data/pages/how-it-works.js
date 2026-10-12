@@ -1,69 +1,63 @@
 // =========================================================
 // Landing page copy: How It Works
 // =========================================================
-// Built from the operator's How It Works brief, brand changed to Lavandbit.
-// Content left out, per the operator's rules:
-//   * the whole account manager call step, with its 24 hour timeframe. The
-//     getting started process went from four steps to three, and the title
-//     and meta description no longer promise four.
-//   * the partner broker line and the "your money is held by the broker"
-//     wording in the funding step.
-//   * the deposit methods row, the where funds are held row and the
-//     withdrawal time row from the deposits and withdrawals table, all
-//     bracketed in the brief. Minimum deposit and the withdrawal request row
-//     survive, which is most of that table gone.
-//   * the unconfirmed verification timeframe in the FAQ, replaced with a
-//     plain answer that promises nothing.
-//   * the account manager mentions in the FAQ, the closing copy and the
-//     setup help.
-//   * the review link from the brief, remapped to /review.
-// House rules: no dashes in visible copy, Title Case on headings, and no
-// figures beyond the operator's AU$250 minimum and the brief's own two
-// minutes.
+// Built from the operator's How It Works brief, rewritten for Lavandbit.
+//
+// Left out of the brief, because none of it could be verified:
+//   * the account manager call step, with its 24 hour timeframe
+//   * the partner broker, and the line about the broker holding the money
+//   * the deposit methods, custody and withdrawal time rows of the table
+//   * any figure other than the operator's AU$250 minimum
+// The brief's own editor note says to keep only what is true, and the audit
+// suite asserts that each of those stays out.
+//
+// House rules: no dashes of any kind in visible copy, Title Case on every
+// heading word, contractions in the marketing voice, and no invented figures.
 // =========================================================
 
 export default {
   route: 'how-it-works',
 
   meta: {
-    title: 'How Does Lavandbit Work? AI Trading Explained',
+    title: 'How Lavandbit Works | AI Trading In Three Steps',
     description:
-      'See how Lavandbit works, from free sign up to your first AI trade. Learn what the AI does and how to set your risk limits. Register free.',
+      'From a free sign up to your first AI trade: what the engine does, how the two modes differ, and the limits you set. Register free in two minutes.',
     keywords:
-      'how does Lavandbit work, Lavandbit how it works, how AI trading works, Lavandbit',
-    ogImageAlt: 'How Lavandbit works, from sign up to your first AI trade',
+      'how does Lavandbit work, Lavandbit how it works, how AI trading works, AI trading platform Australia',
+    ogImageAlt: 'How Lavandbit works, from free sign up to your first AI trade',
   },
 
-  mark: { family: 'orbit', accent: 'light' },
+  mark: { family: 'orbit', accent: 'lime' },
 
   hero: {
     eyebrow: 'Step By Step',
-    title: 'How Does Lavandbit Work? AI Trading Made Simple',
-    lead: 'Lavandbit does the hard part of trading for you. It watches the markets, studies the data and spots possible trades. You stay in control of your money, your limits and every setting. Here is exactly how Lavandbit works, step by step.',
-    cta: { label: 'Register Free In Two Minutes', scroll: '#register' },
+    title: 'How Does Lavandbit Work? A Plain English Walkthrough',
+    lead: 'Lavandbit watches the markets, studies the data and writes the trade idea. You decide the limits the engine works inside, and you can pause it whenever you like. Here is the whole process, start to finish.',
+    points: ['Free to register', 'A minimum deposit of AU$250', 'You set every limit'],
+    cta: { label: 'Create My Free Account', scroll: '#register' },
   },
 
   sections: [
     {
       type: 'steps',
       eyebrow: 'Get Started',
-      title: 'Getting Started With Lavandbit In 3 Steps',
-      lead: 'The whole setup takes about two minutes of your time.',
+      title: 'Getting Started In Three Steps',
+      lead: 'The setting up is the short part. The engine does the rest of the waiting.',
       steps: [
         {
           n: '01',
           title: 'Create Your Free Account',
-          text: 'Fill in the short form with your name, email and Australian phone number. Registration is free and takes about two minutes.',
+          text: 'Fill in the short form with your name, email and Australian phone number. Registration costs nothing and takes about two minutes.',
         },
         {
           n: '02',
-          title: 'Fund Your Account',
-          text: 'The minimum deposit is AU$250. Your balance is ready to trade once the funds arrive.',
+          title: 'Put Funds In Your Account',
+          text: 'The minimum deposit is AU$250. However much you start with, the rule is the same: only money you could lose without it changing your week.',
         },
         {
           n: '03',
-          title: 'Choose A Mode And Start Trading',
-          text: 'Pick Automated mode or Signal mode, set your risk limits, and the AI gets to work. You can track every trade from your dashboard.',
+          title: 'Choose A Mode And Set Your Limits',
+          text: 'Pick Automated or Signal mode. Set your stop loss, take profit and daily limit, and the engine goes to work inside those rules.',
         },
       ],
     },
@@ -71,33 +65,33 @@ export default {
     {
       type: 'cards',
       eyebrow: 'Behind The Scenes',
-      title: 'What The Lavandbit AI Does Behind The Scenes',
-      lead: 'Here is what happens every time the AI looks for a trade. The loop runs 24/7, so the platform keeps watching even when you are not.',
+      title: 'What The Engine Does Behind The Scenes',
+      lead: 'One pass through these five steps is what produces a single trade idea. The loop runs all day and all night, whether or not you are watching.',
       items: [
         {
           icon: 'radar',
-          title: 'Collects Data',
-          text: 'Live prices, charts, volume and market news from across crypto, forex, stocks and commodities.',
+          title: 'Reads The Market',
+          text: 'Live prices, charts, trading volume and market news across crypto, forex, stocks, commodities and indices.',
         },
         {
           icon: 'bars',
-          title: 'Analyses Patterns',
-          text: 'Machine learning models look for trends, momentum and price patterns.',
+          title: 'Looks For Patterns',
+          text: 'Machine learning models study trends, momentum and the shapes that repeat in price data, without getting tired.',
         },
         {
           icon: 'sliders',
           title: 'Checks Your Rules',
-          text: 'Every idea is filtered through your risk limits and your chosen markets.',
+          text: 'Every idea is filtered through your limits and the markets you switched on. Anything outside them is dropped.',
         },
         {
           icon: 'target',
-          title: 'Creates A Signal',
-          text: 'A clear buy or sell idea with a suggested entry, stop loss and take profit.',
+          title: 'Writes A Signal',
+          text: 'A clear buy or sell idea, with a suggested entry, a stop loss and a take profit attached to it.',
         },
         {
           icon: 'bolt',
-          title: 'Acts Or Alerts',
-          text: 'In Automated mode it places the trade. In Signal mode it waits for your approval.',
+          title: 'Acts Or Waits',
+          text: 'In Automated mode the engine places the trade. In Signal mode it shows you the idea and waits for your answer.',
         },
       ],
     },
@@ -107,149 +101,123 @@ export default {
       eyebrow: 'Compared',
       tint: true,
       image: {
-        src: '/images/workspace.jpg',
-        width: 1200,
-        height: 900,
-        alt: 'A workspace with laptops open on a shared table',
+        src: '/images/lavandbit/trade-anywhere.webp',
+        width: 1100,
+        height: 825,
+        alt: 'Someone checking a price chart on a laptop and a phone',
       },
-      title: 'Automated Mode Vs Signal Mode',
-      lead: 'Two ways to trade, and you can switch between them at any time.',
+      title: 'Automated Mode And Signal Mode Compared',
+      lead: 'Two ways to work with the same engine, and the switch between them takes one click.',
       columns: ['Aspect', 'Automated Mode', 'Signal Mode'],
       rows: [
-        ['Who Places Trades', 'The AI, within your limits', 'You, after reviewing the signal'],
-        ['Time Needed', 'Very little', 'A few minutes a day'],
-        ['Best For', 'Busy people and beginners', 'People who want full control'],
-        ['Can You Switch?', 'Yes, at any time', 'Yes, at any time'],
+        ['Who Places The Trade', 'The engine, inside your limits', 'You, after reading the signal'],
+        ['Time It Asks Of You', 'Almost none', 'A few minutes a day'],
+        ['Best For', 'Busy weeks and first steps', 'Hands on decision making'],
+        ['Can You Switch', 'At any time', 'At any time'],
       ],
     },
 
     {
       type: 'checklist',
       eyebrow: 'Your Rules',
-      title: 'You Stay In Control Of Risk',
-      lead: 'The AI only works inside the rules you set. You can adjust these at any time:',
-      items: [
-        { icon: 'alert', title: 'Stop Loss.', text: 'Closes a trade if the price moves too far against you.' },
-        { icon: 'clock', title: 'Take Profit.', text: 'Locks in gains when a price target is hit.' },
-        { icon: 'sliders', title: 'Daily Limit.', text: 'Caps how much can be traded each day.' },
-        { icon: 'coins', title: 'Market Choice.', text: 'Turn markets on or off, such as crypto only.' },
-        { icon: 'shield', title: 'Pause Button.', text: 'Stops all automated trading with one click.' },
-      ],
-    },
-
-    {
-      type: 'cards',
-      eyebrow: 'The Dashboard',
-      title: 'Your Lavandbit Dashboard',
-      lead: 'Everything is in one simple, browser based dashboard. No app download needed.',
+      title: 'The Limits The Engine Works Inside',
+      lead: 'None of these settings are hidden behind a support ticket. They sit on your dashboard, and you can change them whenever you want.',
       items: [
         {
-          icon: 'devices',
-          title: 'Runs In Your Browser',
-          text: 'Open it on a phone, a tablet or a laptop. Nothing to install.',
+          icon: 'alert',
+          title: 'Stop Loss.',
+          text: 'Closes a trade if the price moves too far against you, so one bad call does not become a bad month.',
+        },
+        {
+          icon: 'target',
+          title: 'Take Profit.',
+          text: 'Closes a trade when it reaches the level you chose, rather than hoping for one more good day.',
         },
         {
           icon: 'clock',
-          title: 'Trades In Real Time',
-          text: 'Open and closed trades, kept up to date as they happen.',
+          title: 'Daily Limit.',
+          text: 'Caps how much the engine can put to work in a single day.',
         },
         {
-          icon: 'receipt',
-          title: 'Your Balance And History',
-          text: 'Account balance and trade history in one place.',
+          icon: 'globe',
+          title: 'Market Choice.',
+          text: 'Switch whole markets on or off. If you would rather the engine left crypto alone, it does.',
         },
         {
-          icon: 'sliders',
-          title: 'Signals And Settings',
-          text: 'See current AI signals and change your settings.',
-        },
-        {
-          icon: 'exchange',
-          title: 'Deposits And Withdrawals',
-          text: 'Send a request any time from your dashboard.',
+          icon: 'bolt',
+          title: 'The Pause Button.',
+          text: 'One click stops all automated trading. Your open positions stay visible so you can manage them yourself.',
         },
       ],
     },
 
     {
-      type: 'table',
-      eyebrow: 'Funding',
+      type: 'feature',
+      tint: true,
+      eyebrow: 'The Dashboard',
+      title: 'Everything Runs In A Browser Tab',
+      lead: 'There is no app to download and nothing to install.',
+      paragraphs: [
+        'Open Lavandbit on a desktop, a laptop, a tablet or a phone, and you get the same dashboard: your balance, your open positions, the signals the engine has written and every trade it has taken.',
+        'Because it lives in the browser, there is no update to install before you can check on a position, and no second device that falls out of step with the first.',
+      ],
       image: {
-        src: '/images/markets.jpg',
-        width: 1200,
-        height: 900,
-        alt: 'City lights across a continent seen from orbit at night',
+        src: '/images/lavandbit/app-fund.webp',
+        width: 900,
+        height: 1172,
+        alt: 'A phone showing a funded account with a balance and sample figures',
       },
-      title: 'How Deposits And Withdrawals Work',
-      columns: ['Item', 'Details'],
-      rows: [
-        ['Minimum Deposit', 'AU$250'],
-        ['Withdrawals', 'Request any time from your dashboard'],
-      ],
-    },
-
-    {
-      type: 'checklist',
-      eyebrow: 'Before You Start',
-      title: 'What You Need To Get Started',
-      items: [
-        { icon: 'globe', title: 'Be 18 Or Older.', text: 'Lavandbit accounts are for Australian residents.' },
-        { icon: 'check', title: 'A Photo ID.', text: 'A driver licence or passport is fine.' },
-        { icon: 'alert', title: 'Proof Of Address.', text: 'A recent bill or bank statement will do.' },
-        { icon: 'receipt', title: 'A Minimum Deposit Of AU$250.', text: 'That is the starting amount for a live account.' },
-        { icon: 'devices', title: 'A Device With A Web Browser.', text: 'No app to install.' },
-      ],
     },
   ],
 
   faq: {
-    title: 'How Lavandbit Works: FAQs',
+    title: 'How It Works: Questions',
     items: [
       {
-        q: 'How Does Lavandbit Work?',
-        a: 'Lavandbit uses AI to scan markets 24/7 and create trade signals. You either approve each trade yourself or let the platform trade automatically within your limits.',
+        q: 'What Does Lavandbit Actually Do?',
+        a: 'It watches market data, writes trade ideas from what it finds, and either places those trades inside your limits or shows them to you to approve.',
       },
       {
-        q: 'Do I Need Trading Experience?',
-        a: 'No. The platform is built for beginners, and setup is guided. You can approve every trade yourself while you learn.',
+        q: 'Is There An App To Download?',
+        a: 'No. Lavandbit runs in your web browser on any device, so there is nothing to install and nothing to keep updated.',
       },
       {
-        q: 'How Long Does It Take To Start?',
-        a: 'Registration takes about two minutes. After that, how quickly you are ready depends on the checks your account needs.',
+        q: 'How Much Do I Need To Start?',
+        a: 'The minimum deposit is AU$250. Registration itself is free.',
       },
       {
-        q: 'Can I Stop The AI At Any Time?',
-        a: 'Yes. You can pause automated trading or switch to Signal mode whenever you want.',
+        q: 'Can I Stop The Automated Trading?',
+        a: 'Yes. The pause button stops all automated trading with one click, and your open positions stay visible on the dashboard.',
       },
       {
-        q: 'Does The AI Always Make Profitable Trades?',
-        a: 'No. AI improves speed and analysis, but some trades will lose money. Always set limits and only trade what you can afford to lose.',
+        q: 'Does The Engine Ever Lose Money?',
+        a: 'Yes, and any platform telling you otherwise is not being straight with you. The engine follows your rules faithfully. It cannot promise that those rules will win.',
       },
     ],
   },
 
   cta: {
-    title: 'Ready To See How Lavandbit Works For You?',
-    text: 'Sign up free, set your limits, and decide if AI trading fits your goals. There is no cost to register.',
-    label: 'Start My Free Registration',
+    title: 'Ready To See It Work?',
+    text: 'Registration is free, takes about two minutes, and nothing trades until you have set your own limits.',
+    label: 'Create My Free Account',
     scroll: '#register',
   },
 
   related: [
     {
-      label: 'Lavandbit Review',
-      text: 'Read our full review of the platform.',
+      label: 'Is Lavandbit Legit?',
+      text: 'Our own review, including where it falls short.',
       href: '/review',
     },
     {
-      label: 'Risk Management Tools',
-      text: 'See the limits every trade runs inside.',
-      href: '/risk-management-tools',
+      label: 'Why Invest With Lavandbit?',
+      text: 'What AI assisted trading changes, and what it does not.',
+      href: '/why-invest',
     },
     {
-      label: 'What Is AI Trading?',
-      text: 'The plain English answer, without the hype.',
-      href: '/what-is-ai-trading',
+      label: 'Risk Disclosure',
+      text: 'The downside, written so it can be understood.',
+      href: '/risk-disclosure',
     },
   ],
 }

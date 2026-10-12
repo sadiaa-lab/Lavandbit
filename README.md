@@ -58,11 +58,25 @@ The homepage is the flagship and it is complete. So are the routes the
 standing brief requires: About Us, Contact, FAQ, Terms, Privacy Policy,
 Risk Disclosure, Thank You and the 404.
 
-**The fourteen SEO content pages are deliberately not routed yet.** Their copy
+Three of the brief's content pages went live on 2026-10-12, rewritten in
+Lavandbit's own words rather than brand swapped:
+
+```
+/how-it-works   how the engine works, the two modes, and the limits
+/review         an honest review, published by us and saying so, downsides included
+/why-invest     the case for AI assisted trading, and its limits
+```
+
+**The remaining content pages are deliberately not routed yet.** Their copy
 still belongs to the sibling project this build was cloned from, and shipping
 another site's words under this brand is worse than a shorter site.
 `src/data/pages/index.js` lists what is live; each page comes back as its copy
 is rewritten for Lavandbit. The briefs for them sit in `.arttmp/briefs/`.
+
+**`/demo-account` is deliberately not published.** The operator confirmed on
+2026-10-12 that no demo account exists, and the brief's own editor note says
+that page goes up only if one really does. The audit asserts the demo claim
+stays out of the copy everywhere.
 
 **The audit suite has been adapted and passes 10/10.** Domain, brand, nav
 count, homepage h1 and the relay endpoint were the parts that needed

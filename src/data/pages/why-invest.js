@@ -1,98 +1,93 @@
 // =========================================================
 // Landing page copy: Why Invest
 // =========================================================
-// Built from the operator's Why Invest brief, brand changed to Lavandbit.
-// Content left out, per the operator's rules:
-//   * the 33% cryptocurrency ownership figure and the Independent Reserve
-//     index it came from. The point that crypto has gone mainstream in
-//     Australia survived; the number and the source did not.
-//   * the whole Investor Protection section: the broker partner, the AFSL
-//     number, the ASIC leverage limits, negative balance protection, the
-//     margin close out line and the "funds are held by the broker" wording.
-//     The section existed only to carry claims we cannot publish.
-//   * the dedicated account manager and the Australian support hours in
-//     benefit 7, which is now a straightforward Australian focus.
-//   * the account manager mention in the weekly review tip and in the
-//     beginner FAQ answer.
-//   * negative balance protection from the "can I lose money" FAQ answer.
-//   * the review link from the brief, remapped to /review.
-// House rules: no dashes in visible copy, Title Case on headings, and no
-// figures beyond the operator's AU$250 minimum and the brief's own numbers.
+// Built from the operator's Why Invest brief, rewritten for Lavandbit.
+//
+// Left out of the brief, because none of it could be verified:
+//   * the statistic about how many Australians hold crypto, which came with
+//     a citation the operator had not confirmed the right to publish
+//   * the account manager, support hours and AUD deposit claims
+//   * the ASIC licence section, which the brief itself said to keep only if a
+//     partner broker really holds the licence
+//   * every profit figure and win rate
+// House rules: no dashes in visible copy, Title Case headings, contractions,
+// no invented figures. The only number on the page is the operator's AU$250.
 // =========================================================
 
 export default {
   route: 'why-invest',
 
   meta: {
-    title: 'Why Invest With Lavandbit? Benefits Of AI Trading',
+    title: 'Why Invest With Lavandbit? AI Trading In Australia',
     description:
-      'Why invest with Lavandbit? See the benefits of AI trading for Australians: 24/7 market scanning, rule based trades, a low AU$250 start. Register free.',
+      'What AI assisted trading changes, what it does not, and the seven reasons Australians look at it. The minimum deposit is AU$250. Create your account.',
     keywords:
       'why invest with Lavandbit, benefits of AI trading, is AI trading worth it Australia, AI investing Australia',
-    ogImageAlt: 'Why invest with Lavandbit, the benefits of AI trading in Australia',
+    ogImageAlt: 'Why Australians look at AI assisted trading with Lavandbit',
   },
 
   mark: { family: 'pulse', accent: 'blue' },
 
   hero: {
-    eyebrow: 'Why Lavandbit',
+    eyebrow: 'The Case For It',
     title: 'Why Invest With Lavandbit? Smarter Trading, Built For Australians',
-    lead: 'Markets never sleep, but you have to. Lavandbit gives everyday Australians an AI that watches the markets around the clock, spots opportunities fast and trades inside the limits you choose. Here is why AI assisted trading is worth a closer look.',
-    cta: { label: 'Start Free In Two Minutes', scroll: '#register' },
+    lead: 'Markets do not keep office hours, and most people cannot watch them all day. Lavandbit gives you an engine that watches when you cannot, writes the trade idea, and works inside limits you choose. Here is what that changes, and what it does not.',
+    points: ['Built for Australian users', 'A minimum deposit of AU$250', 'Your rules, your limits'],
+    cta: { label: 'Create My Free Account', scroll: '#register' },
   },
 
   sections: [
     {
       type: 'prose',
-      eyebrow: 'Market Context',
-      title: 'Why Australians Are Turning To AI Trading',
+      eyebrow: 'The Shift',
+      title: 'Why Australians Are Turning To AI Tools',
       paragraphs: [
-        'Investing has changed. Crypto and other markets have moved into the mainstream in Australia.',
-        'Markets also move faster than they used to, and most people simply don’t have hours each day to watch charts.',
-        'That is where AI trading comes in. Instead of reacting late or trading on gut feeling, AI tools process huge amounts of market data in seconds and turn it into clear, rule based decisions.',
+        'Investing has changed shape. Markets move faster than they did a decade ago, news arrives in seconds, and the number of markets a person could reasonably follow has grown well past what any one pair of eyes can manage.',
+        'At the same time, most people have less free time than they used to. The result is a gap between the trading people would like to do and the trading their evenings allow.',
+        'AI assisted trading exists to close that gap. Instead of reacting late, or trading on a feeling, the engine reads far more market data than a person can hold in their head and turns it into a decision that follows rules you set in advance.',
       ],
     },
 
     {
       type: 'cards',
       eyebrow: 'The Benefits',
-      title: '7 Reasons To Invest With Lavandbit',
-      lead: 'Here is what the platform does for you, in plain terms.',
+      title: 'Seven Reasons To Look At Lavandbit',
+      lead: 'Each of these is a change you can actually feel in the first month, rather than a feature on a list.',
       items: [
         {
           icon: 'scale',
-          title: 'Trades Without Emotion',
-          text: 'Fear and greed cause many trading mistakes, like panic selling or chasing a hype coin. The AI follows data and your rules, not emotions.',
+          title: 'Decisions Without Emotion',
+          text: 'Panic selling and chasing a rising price are the two most expensive habits in trading. The engine follows the data and your rules instead of the mood of the day.',
         },
         {
           icon: 'clock',
-          title: 'Watches The Markets 24/7',
-          text: 'Crypto trades all day, every day. Forex runs around the clock on weekdays. Lavandbit keeps scanning while you work, sleep or spend time with family.',
+          title: 'Coverage Around The Clock',
+          text: 'Crypto never closes, and forex runs through the week. The engine keeps reading markets while you work, sleep or spend the evening away from a screen.',
         },
         {
           icon: 'bolt',
-          title: 'Faster Than Manual Trading',
-          text: 'The AI analyses prices, volume, trends and news in seconds. That speed helps you act on moves a person might spot too late.',
+          title: 'Speed A Person Cannot Match',
+          text: 'Prices, volume, trends and news are processed in seconds rather than after dinner. That speed matters most on the days when the market moves fastest.',
         },
         {
           icon: 'coins',
-          title: 'Start Small With AU$250',
-          text: 'You don’t need a large portfolio. A minimum deposit of AU$250 lets you test AI trading with an amount you are comfortable with.',
+          title: 'Start Smaller Than You Think',
+          text: 'The minimum deposit is AU$250, so you can see how the platform behaves with an amount whose loss would not change anything important.',
         },
         {
           icon: 'globe',
-          title: 'Diversify Across 5 Markets',
-          text: 'Crypto, forex, stocks, commodities like gold and indices like the ASX 200, all from one account. Spreading your trades can help reduce reliance on any single market.',
+          title: 'Five Markets, One Account',
+          text: 'Crypto, forex, stocks, commodities and indices sit side by side on one dashboard, which makes spreading your attention across markets practical.',
         },
         {
           icon: 'sliders',
-          title: 'You Stay In Full Control',
-          text: 'Set your stop loss, take profit and daily limits. Choose Automated or Signal mode. Pause trading any time with one click.',
+          title: 'You Keep The Controls',
+          text: 'Stop loss, take profit, daily limits and the choice of markets all stay in your hands, and the engine cannot trade outside them.',
         },
         {
-          icon: 'building',
-          title: 'Built For Australians',
-          text: 'Lavandbit is made for Australian users, with deposits in AUD and a website written in plain English.',
+          icon: 'target',
+          title: 'Built Around Australia',
+          text: 'The platform is designed for Australian users, with local markets such as the ASX 200 on the list and support you can reach from this site.',
         },
       ],
     },
@@ -100,100 +95,95 @@ export default {
     {
       type: 'table',
       eyebrow: 'Compared',
-      title: 'Manual Trading Vs Investing With Lavandbit AI',
-      columns: ['Aspect', 'Manual Trading', 'Lavandbit AI'],
+      tint: true,
+      title: 'Manual Trading And AI Assisted Trading',
+      lead: 'Not a contest, because the two are good at different things. It is a fair picture of where each one struggles.',
+      columns: ['Aspect', 'Manual Trading', 'With Lavandbit'],
       rows: [
-        ['Market Watching', 'Only when you are free', '24/7, automatically'],
-        ['Speed', 'Minutes to hours', 'Seconds'],
-        ['Emotion', 'Fear and greed can creep in', 'Rule based decisions'],
-        ['Data Analysed', 'A few charts at a time', 'Thousands of data points'],
-        ['Time Needed', 'Hours each day', 'A few minutes a day'],
-        ['Risk Limits', 'Easy to ignore', 'Applied to every trade'],
+        ['Market Watching', 'Only when you are free', 'Around the clock'],
+        ['Speed Of Reaction', 'Minutes, sometimes hours', 'Seconds'],
+        ['Emotional Pull', 'Fear and greed get a vote', 'Rule based decisions'],
+        ['Data Considered', 'A few charts at a time', 'A wide sweep of market data'],
+        ['Time It Asks', 'Hours each day', 'A few minutes a day'],
+        ['Keeping To Limits', 'Easy to talk yourself out of', 'Applied to every trade'],
       ],
     },
 
     {
       type: 'prose',
       eyebrow: 'Honest Expectations',
-      title: 'What Lavandbit Can And Can’t Do',
-      lead: 'We believe honest expectations make better investors, so here is the truth.',
+      title: 'What The Engine Can And Cannot Do',
       paragraphs: [
-        'Lavandbit can save you hours of research and chart watching. It can help you avoid emotional, impulsive trades, apply your risk rules to every single trade, and give you a simple way to start.',
-        'But it can’t guarantee profits. No AI can, and no person can. It can’t remove market risk, because some trades will lose money. And it can’t replace personal financial advice.',
+        'It can watch more markets than you can, react faster than you can, and keep to a plan without negotiating with itself at eleven at night. Those are real advantages, and they are the reason people use tools like this.',
+        'It cannot tell you what the market will do next, it cannot make a losing strategy win, and it cannot remove risk from trading. Anyone offering you those three things is selling something that does not exist.',
+        'So the honest framing is this: Lavandbit changes how much of the work gets done and how consistently your rules are followed. Whether that turns into a good outcome still depends on the rules, the market and the amount of risk you chose to carry.',
       ],
     },
 
     {
       type: 'checklist',
-      eyebrow: 'Smart Start',
-      title: '5 Smart Ways To Start Investing With AI',
-      items: [
-        { icon: 'receipt', title: 'Start With The Minimum.', text: 'Begin with AU$250 and grow only when you are comfortable.' },
-        { icon: 'alert', title: 'Always Set A Stop Loss.', text: 'Decide how much you are willing to lose before every trade.' },
-        { icon: 'scale', title: 'Spread Your Trades.', text: 'Don’t put everything into one market or one coin.' },
-        { icon: 'devices', title: 'Try Signal Mode First.', text: 'Approve trades yourself while you learn how the AI thinks.' },
-        { icon: 'sliders', title: 'Review Weekly.', text: 'Check your results and adjust your settings as you go.' },
-      ],
-    },
-
-    {
-      type: 'cards',
-      eyebrow: 'Who It’s For',
-      title: 'Who Is Lavandbit Best For?',
+      eyebrow: 'Starting Well',
+      title: 'Five Sensible Ways To Begin',
+      lead: 'None of this is exciting advice. It is the advice that keeps people in the game long enough to learn something.',
       items: [
         {
+          icon: 'receipt',
+          title: 'Start With The Minimum.',
+          text: 'Begin with AU$250 and add more only once you have watched a full month, including a losing week, go by.',
+        },
+        {
+          icon: 'alert',
+          title: 'Decide What Losing Looks Like First.',
+          text: 'Pick the amount whose loss would annoy you but not change your plans, then treat that number as the ceiling rather than the starting point.',
+        },
+        {
           icon: 'target',
-          title: 'Beginners',
-          text: 'You want guided, simple trade ideas as you learn.',
+          title: 'Set Limits Before The First Trade.',
+          text: 'Stop loss, take profit and a daily cap set in a calm moment are worth more than any setting changed in a panicked one.',
+        },
+        {
+          icon: 'bars',
+          title: 'Give It Enough Time To Judge.',
+          text: 'A week tells you nothing. Judge the process after a stretch that includes both good days and bad ones.',
         },
         {
           icon: 'clock',
-          title: 'Busy Professionals',
-          text: 'You can’t watch markets all day, and you shouldn’t have to.',
-        },
-        {
-          icon: 'coins',
-          title: 'Crypto Investors',
-          text: 'You want a smarter, round the clock approach to a market that never sleeps.',
-        },
-        {
-          icon: 'bolt',
-          title: 'Experienced Traders',
-          text: 'You want faster data and automation that follows your own rules.',
+          title: 'Keep Adding To What You Learn.',
+          text: 'Read the risk disclosure, ask questions through the contact page, and get independent advice before committing money you are unsure about.',
         },
       ],
     },
   ],
 
   faq: {
-    title: 'Why Invest With Lavandbit: FAQs',
+    title: 'Why Invest: Common Questions',
     items: [
       {
-        q: 'Why Invest With Lavandbit Instead Of Trading Myself?',
-        a: 'Lavandbit watches markets 24/7, analyses data in seconds and follows your rules without emotion. It saves time and helps you stay disciplined.',
-      },
-      {
         q: 'Is AI Trading Worth It In Australia?',
-        a: 'For many people it is a useful tool, especially if they are short on time. But it is not a shortcut to guaranteed profit. Start small and set clear limits.',
+        a: 'It is worth it for people who want market exposure without spending hours on charts, and who understand that the risk stays exactly the same. It is not worth it for anyone hoping that automation removes the chance of loss.',
       },
       {
-        q: 'Is Lavandbit Good For Beginners?',
-        a: 'Yes. The dashboard is simple, and setup is guided. You can approve every trade yourself while you learn.',
+        q: 'How Much Do I Need To Start With Lavandbit?',
+        a: 'The minimum deposit is AU$250, and registration is free.',
       },
       {
-        q: 'How Much Should I Invest?',
-        a: 'Start with an amount you can afford to lose. The minimum is AU$250.',
+        q: 'Do I Need To Understand Charts?',
+        a: 'No. Signals arrive written in plain English, and Signal mode lets you read every idea before deciding whether to act on it.',
       },
       {
-        q: 'Can I Lose Money With Lavandbit?',
-        a: 'Yes. All trading carries risk. Stop loss settings help limit losses, but they cannot remove risk.',
+        q: 'What Happens If I Change My Mind?',
+        a: 'You can pause automated trading with one click, change your limits at any time, or request a withdrawal from your dashboard.',
+      },
+      {
+        q: 'Can I Lose Money?',
+        a: 'Yes. All trading carries risk, and stop loss settings limit losses rather than remove them. Only ever trade money you can afford to lose.',
       },
     ],
   },
 
   cta: {
-    title: 'Ready To Invest Smarter?',
-    text: 'Join Australians using AI to make clearer, faster trading decisions. Registration is free and takes about two minutes.',
+    title: 'Ready To Start Smaller And Smarter?',
+    text: 'Registration is free, takes about two minutes, and nothing trades until you have set the rules yourself.',
     label: 'Create My Free Account',
     scroll: '#register',
   },
@@ -201,18 +191,18 @@ export default {
   related: [
     {
       label: 'How Lavandbit Works',
-      text: 'The full process, from sign up to your first trade.',
+      text: 'The whole process, from sign up to your first trade.',
       href: '/how-it-works',
     },
     {
-      label: 'Lavandbit Review',
-      text: 'Read our full review of the platform.',
+      label: 'Is Lavandbit Legit?',
+      text: 'Our own review, including where it falls short.',
       href: '/review',
     },
     {
-      label: 'Demo Account',
-      text: 'Try the platform with virtual funds first.',
-      href: '/demo-account',
+      label: 'Risk Disclosure',
+      text: 'The downside, written so it can be understood.',
+      href: '/risk-disclosure',
     },
   ],
 }

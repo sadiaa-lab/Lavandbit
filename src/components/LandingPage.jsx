@@ -168,7 +168,10 @@ function Table({ s, flip }) {
           </tbody>
         </table>
       </div>
-      {s.note ? <p className="lp-note reveal">{s.note}</p> : null}
+      {/* `lp-note` is the two column editorial layout, and a lone paragraph
+          dropped into it lands in the narrow column and wraps every four
+          words. A table note is a caption, so it gets its own class. */}
+      {s.note ? <p className="lp-table-note reveal">{s.note}</p> : null}
     </>
   )
 

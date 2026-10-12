@@ -135,10 +135,10 @@ export const HOW_IT_WORKS = {
   ],
   cta: { label: 'Start My Free Registration', scroll: '#register' },
   image: {
-    src: '/images/lavandbit/app-wallet.webp',
+    src: '/images/lavandbit/app-register.webp',
     width: 900,
-    height: 1063,
-    alt: 'A phone showing an account screen with a balance and sample figures',
+    height: 1107,
+    alt: 'A phone showing a wallet with a balance, recent transactions and sample figures',
     sample: true,
   },
 }

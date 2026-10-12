@@ -64,7 +64,16 @@ function send(res, file, status = 200) {
   res.writeHead(status, {
     'Content-Type': TYPES[ext] ?? 'application/octet-stream',
     // Match Vercel: HTML is revalidated, hashed assets are immutable.
-    'Cache-Control': ext === '.html' ? 'no-cache' : file.includes(`${path.sep}assets${path.sep}`) ? 'public, max-age=31536000, immutable' : 'public, max-age=3600',
+    //
+    // Everything else - images, fonts, flags - is no-cache too, and that is a
+    // change from the hour this server used to allow. The operator replaces
+    // image files under the same name while reviewing them, and an hour of
+    // browser cache meant a replaced mockup kept showing the previous one, on
+    // a page that was otherwise correct. Revalidation on a local preview costs
+    // nothing and removes a whole class of "it still looks wrong".
+    'Cache-Control': file.includes(`${path.sep}assets${path.sep}`)
+      ? 'public, max-age=31536000, immutable'
+      : 'no-cache',
   })
   res.end(body)
 }

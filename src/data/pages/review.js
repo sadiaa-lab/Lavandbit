@@ -1,211 +1,236 @@
-// The review page, from the operator's brief.
+// =========================================================
+// Landing page copy: Review
+// =========================================================
+// Built from the operator's review brief. This page is published by
+// Lavandbit, so it has to be honest about that and about the downsides; a
+// review that only lists the good parts is an advert with a review headline.
 //
-// A "is this a scam" page published by the company itself has to be careful
-// about one thing above all: it cannot look like praise. The brief's editor
-// note says as much, and the page is written to it. The cons section is real,
-// the verdict names the thing that matters, and nothing claims a rating.
-//
-// Dropped: the broker partner and ASIC licence claims, "256-bit SSL", the
-// dedicated account manager, every fee and withdrawal timeframe (all
-// bracketed), the official domain and support address, and the "registered
-// platform" line in the FAQ. None of it could be confirmed.
+// Left out of the brief, because none of it could be verified:
+//   * the star ratings, review counts and "verified user" testimonials
+//   * the broker partner row, and the broker's licence number, which the
+//     brief left as a bracketed blank
+//   * the account manager, in the summary table and the process steps
+//   * the demo mode mention
+// House rules: no dashes in visible copy, Title Case headings, contractions,
+// no invented figures.
+// =========================================================
 
 export default {
   route: 'review',
+
   meta: {
-    title: 'Is Lavandbit Scam Or Legit? Honest Review 2026',
+    title: 'Is Lavandbit Legit Or A Scam? An Honest Review',
     description:
-      'Is Lavandbit scam or legit? An honest review: how it works, the AU$250 deposit, the pros and cons, and how to spot fake Lavandbit sites.',
-    keywords: 'Lavandbit review, is Lavandbit scam, is Lavandbit legit, Lavandbit Australia',
-    ogImageAlt: 'Is Lavandbit scam or legit? An honest review',
+      'A straight look at Lavandbit: what it does, what it costs, where it falls short, and the checks worth making before you deposit. Register free.',
+    keywords:
+      'Lavandbit review, is Lavandbit legit, is Lavandbit a scam, Lavandbit Australia, AI trading platform review',
+    ogImageAlt: 'An honest review of the Lavandbit AI trading platform',
   },
+
   mark: { family: 'blocks', accent: 'lime' },
+
   hero: {
     eyebrow: 'Review',
-    title: 'Lavandbit Review: An Honest Look At The AI Trading Platform',
-    lead: 'Thinking about trying Lavandbit? This page answers the questions most Australians ask before they sign up: what it is, how it works, what it costs, and how to check it is safe. We also cover the downsides, because trading always carries risk and you deserve the full picture.',
-    points: ['Written by us, about us', 'Cons included', 'No star ratings'],
-    cta: { label: 'Register Free With Lavandbit', scroll: '#register' },
+    title: 'Lavandbit Review: An Honest Look At The Platform',
+    lead: 'You are reading a review published by Lavandbit itself, so treat it the way you would treat any company writing about its own product. It sets out what the platform does, what it costs, where it falls short, and how to check that you are dealing with us and not an impersonator.',
+    points: ['Published by Lavandbit', 'Downsides included', 'No ratings, no testimonials'],
+    cta: { label: 'Create My Free Account', scroll: '#register' },
   },
+
   sections: [
     {
       type: 'table',
-      eyebrow: 'Quick Summary',
+      eyebrow: 'The Short Version',
       title: 'Lavandbit At A Glance',
-      columns: ['Feature', 'Details'],
+      lead: 'The facts, without the sales page around them.',
+      columns: ['Detail', 'Answer'],
       rows: [
-        ['Platform type', 'Browser based AI trading platform'],
-        ['Available in', 'Australia'],
-        ['Minimum deposit', 'AU$250'],
-        ['Markets', 'Crypto, forex, stocks, commodities, indices'],
-        ['Trading modes', 'Automated mode and Signal mode'],
-        ['App needed?', 'No, it runs in any web browser'],
-        ['Registration fee', 'Free'],
-        ['Trading costs', 'Charged by the broker on each trade'],
+        ['What It Is', 'A browser based AI trading platform'],
+        ['Who It Is For', 'Australian residents, 18 and over'],
+        ['Minimum Deposit', 'AU$250'],
+        ['Markets', 'Crypto, forex, stocks, commodities and indices'],
+        ['Trading Modes', 'Automated mode and Signal mode'],
+        ['App Needed', 'No. It runs in any web browser'],
+        ['Registration Fee', 'Free'],
+        ['Support', 'The contact form on this site, answered by a person'],
       ],
-      note: 'Published by Lavandbit about Lavandbit. There are no star ratings or customer testimonials on this page, because we have no verified ones to publish.',
+      note: 'No rating, no review score and no user count appears on this page. We have no verified figures to put in them, and inventing them would defeat the point of a review.',
     },
+
     {
       type: 'prose',
       eyebrow: 'The Basics',
       title: 'What Is Lavandbit?',
       paragraphs: [
-        'Lavandbit is an AI trading platform built for Australians. It uses machine learning to scan price charts, market news and trends around the clock, then turns that data into clear trade signals.',
-        'You can act on those signals yourself, or let the platform place trades automatically within limits you set.',
+        'Lavandbit is a technology platform that watches market data and turns what it finds into trade ideas. You can approve those ideas yourself, or let the engine place them inside limits you set.',
+        'It is built for people who want market exposure without spending every evening reading charts. It is not a fund, it does not manage your money for you, and it does not promise an outcome.',
       ],
     },
+
     {
       type: 'steps',
-      eyebrow: 'How It Works',
-      title: 'How Does Lavandbit Work?',
+      eyebrow: 'The Process',
+      title: 'How It Works, In Five Steps',
       steps: [
-        { n: '01', title: 'Register For Free', text: 'Fill in a short form with your name, email and phone number. It takes under 2 minutes.' },
-        { n: '02', title: 'Verify Your Identity', text: 'Every account is verified before it can trade. You will need photo ID and proof of address.' },
-        { n: '03', title: 'Fund Your Account', text: 'Deposit a minimum of AU$250 to start. Nothing is charged at sign up.' },
-        { n: '04', title: 'Choose Your Mode And Set Limits', text: 'Pick Automated or Signal mode. Set your stop loss, take profit and daily limits.' },
-        { n: '05', title: 'Track And Adjust', text: 'Watch every trade on your dashboard. Pause, change settings or request a withdrawal at any time.' },
+        {
+          n: '01',
+          title: 'Register For Free',
+          text: 'Fill in a short form with your name, email and phone number. It takes about two minutes.',
+        },
+        {
+          n: '02',
+          title: 'Verify Your Identity',
+          text: 'Accounts are verified before they can trade. You will be asked for photo identification and proof of address.',
+        },
+        {
+          n: '03',
+          title: 'Fund Your Account',
+          text: 'Deposit a minimum of AU$250. Registration itself costs nothing, and nothing trades before you are funded.',
+        },
+        {
+          n: '04',
+          title: 'Set Your Limits',
+          text: 'Choose Automated or Signal mode, then set your stop loss, take profit and daily limit.',
+        },
+        {
+          n: '05',
+          title: 'Track And Adjust',
+          text: 'Every trade stays visible on your dashboard. Change your settings, pause the engine or request a withdrawal from the same screen.',
+        },
       ],
     },
+
     {
       type: 'cards',
-      eyebrow: 'Features',
-      title: 'Key Features In This Review',
+      eyebrow: 'What Stands Out',
+      tint: true,
+      title: 'The Parts Worth Knowing About',
+      lead: 'Four things this platform does well, judged against the alternatives rather than against a sales brochure.',
       items: [
-        { icon: 'clock', title: 'Around The Clock Scanning', text: 'The AI keeps watching markets while you work or sleep, so you get alerts on moves you might miss.' },
-        { icon: 'target', title: 'Two Ways To Trade', text: 'Automated mode suits busy people. Signal mode suits those who want to approve every trade.' },
-        { icon: 'scale', title: 'Risk Controls You Set', text: 'Stop loss, take profit and daily limits keep the AI inside your comfort zone.' },
-        { icon: 'devices', title: 'No App Download', text: 'Lavandbit works on desktop, tablet and phone through your browser.' },
-        { icon: 'chat', title: 'Support You Can Reach', text: 'Message us through the contact page and a person replies, not a bot.' },
+        {
+          icon: 'clock',
+          title: 'It Does Not Sleep',
+          text: 'Crypto trades through the night and forex runs around the clock on weekdays. The engine keeps reading the market while you are asleep or at work.',
+        },
+        {
+          icon: 'scale',
+          title: 'Rules Before Impulse',
+          text: 'The engine works inside limits you set in a calm moment. That is the part of trading most people find hardest to do by hand.',
+        },
+        {
+          icon: 'devices',
+          title: 'No App To Keep Updated',
+          text: 'It runs in a browser on a desktop, laptop, tablet or phone. Nothing to install, nothing to update.',
+        },
+        {
+          icon: 'chat',
+          title: 'A Person Answers',
+          text: 'Messages from the contact page reach a person rather than an autoresponder.',
+        },
       ],
     },
-    {
-      type: 'table',
-      eyebrow: 'Both Sides',
-      title: 'Lavandbit Pros And Cons',
-      lead: 'This is the section that matters most on a review page, and the cons are not decoration.',
-      columns: ['Pros', 'Cons'],
-      rows: [
-        ['Free registration', 'Trading can lose money, even with AI'],
-        ['Low AU$250 starting deposit', 'Australian users only'],
-        ['Automated and manual options', 'No mobile app, browser only'],
-        ['Beginner friendly dashboard', 'AI signals are not guaranteed to be right'],
-        ['Runs on any device', 'Broker spreads and fees apply to trades'],
-      ],
-    },
+
     {
       type: 'checklist',
-      eyebrow: 'What It Costs',
-      title: 'Lavandbit Fees And Minimum Deposit',
-      lead: 'What we can state plainly, and what you should check before you deposit.',
+      icon: 'alert',
+      tone: 'warning',
+      eyebrow: 'The Downsides',
+      title: 'Where Lavandbit Falls Short',
+      lead: 'A review without this section is not a review. These are the honest limitations, and they matter as much as the features above.',
       items: [
-        { icon: 'check', title: 'Registration: free.', text: 'There is no charge to open an account.' },
-        { icon: 'coins', title: 'Minimum deposit: AU$250.', text: 'That is the smallest amount you can open with, not an amount you are pushed toward.' },
-        { icon: 'receipt', title: 'Trading costs:', text: 'spreads and commissions are charged on each trade by the broker holding your account. Read their fee schedule before you deposit.' },
+        {
+          icon: 'alert',
+          title: 'There Is No Demo Account.',
+          text: 'You cannot practise with virtual money here. The smallest honest way to test the platform is to start with the minimum deposit and see how the first weeks feel.',
+        },
+        {
+          icon: 'clock',
+          title: 'Support Is Not A Phone Line.',
+          text: 'Help arrives through the contact form. There is no support number to call at midnight.',
+        },
+        {
+          icon: 'globe',
+          title: 'Australian Residents Only.',
+          text: 'The platform is built around the Australian market and is not offered to residents elsewhere.',
+        },
+        {
+          icon: 'scale',
+          title: 'No Guarantees, Ever.',
+          text: 'Automation makes the process faster and more disciplined. It does not make it safe. You can lose money on this platform exactly as you can anywhere else.',
+        },
       ],
     },
+
     {
-      type: 'checklist',
-      eyebrow: 'Trust',
-      title: 'Is Lavandbit Scam Or Legit?',
-      lead: 'Many people search "is Lavandbit a scam" before signing up, and for good reason. Online trading has many fake platforms, and checking before you deposit is smart. Instead of asking you to just trust us, here is how to check every point yourself.',
-      items: [
-        { icon: 'alert', title: 'No guaranteed profits.', text: 'Any platform that promises guaranteed returns is a red flag. Lavandbit does not, and we will not.' },
-        { icon: 'receipt', title: 'Start small.', text: 'Begin with the AU$250 minimum and request a withdrawal before you add more. How a platform handles a withdrawal tells you more than any review.' },
-        { icon: 'lock', title: 'You are never asked to share access.', text: 'We never ask for your password, your bank PIN, or remote access to your computer.' },
-        { icon: 'check', title: 'Check the address bar.', text: 'Only use this website. Bookmark it rather than clicking links in messages.' },
-      ],
-    },
-    {
-      type: 'checklist',
+      type: 'feature',
       eyebrow: 'Fraud Watch',
-      title: 'Scam Warning Signs: Fake Sites And Impersonators',
-      lead: 'Popular brand names get copied. Scammers may build clone websites, run fake ads or call people while pretending to be from Lavandbit. Watch for these:',
-      items: [
-        { icon: 'globe', title: 'A Different Web Address', text: 'The address in front of you is not this one. Bookmark our site rather than following a link from a message or an ad.' },
-        { icon: 'scale', title: 'Promised Profits', text: 'Anyone promising guaranteed or fixed daily profits is not us. No honest platform can promise that.' },
-        { icon: 'receipt', title: 'Pressure To Deposit', text: 'Being pushed to send more money quickly, or before an offer ends. Real account setup does not work that way.' },
-        { icon: 'devices', title: 'Remote Access Requests', text: 'Anyone asking to control your computer, through AnyDesk, TeamViewer or anything similar.' },
-        { icon: 'coins', title: 'Gift Cards Or Crypto Payments', text: 'A request to pay in gift cards, or in crypto to a personal wallet, is always a scam.' },
-        { icon: 'alert', title: 'A Lavandbit App', text: 'There is no Lavandbit app on the App Store or Google Play. Anything using our name there is not ours.' },
-      ],
-    },
-    {
-      type: 'steps',
-      eyebrow: 'If It Happens',
-      title: 'What To Do If You Spot A Fake Lavandbit Site',
-      steps: [
-        { n: '01', title: 'Stop All Contact', text: 'Do not send any money, and do not share any more information.' },
-        { n: '02', title: 'Contact Your Bank', text: 'Straight away, if you have already paid anything. The sooner they know, the more they can do.' },
-        { n: '03', title: 'Report It', text: 'Report it to Scamwatch at scamwatch.gov.au and to ReportCyber at cyber.gov.au.' },
-        { n: '04', title: 'Tell Us', text: 'Message us through the contact page so we can warn other users.' },
-      ],
-    },
-    {
-      type: 'prose',
-      eyebrow: 'No App',
-      title: 'Is There A Lavandbit App?',
+      title: 'How To Tell Us From A Fake',
+      lead: 'Investment scams borrow the names of real platforms. Four habits that keep you safe.',
       paragraphs: [
-        'No. There is no Lavandbit app to download from the App Store or Google Play. Lavandbit runs fully in your web browser. If you see an app using our name, it is not ours.',
+        'Only use this website, and bookmark it rather than following links from messages or adverts. A convincing copy of a real site is one of the oldest tricks there is.',
+        'We will never ask for your password, your bank PIN or remote access to your computer. We will never ask you to pay in gift cards or send crypto to a personal wallet, and we will never promise a guaranteed return. Anyone who does any of those things is not us.',
       ],
-    },
-    {
-      type: 'checklist',
-      eyebrow: 'Who It Suits',
-      title: 'Who Should Use Lavandbit?',
-      lead: 'This section is here to help you rule yourself out, which is more useful than a list of reasons to sign up.',
-      items: [
-        { icon: 'clock', title: 'It may suit you if you', text: 'are new to trading and want simple signals, are busy and cannot watch markets all day, or want to start small with AU$250.' },
-        { icon: 'alert', title: 'It may not suit you if you', text: 'cannot afford to lose the money you deposit, want guaranteed or fixed returns, or live outside Australia.' },
-      ],
-    },
-    {
-      type: 'prose',
-      eyebrow: 'The Verdict',
-      title: 'Final Verdict',
-      paragraphs: [
-        'Lavandbit offers an easy way for Australians to try AI assisted trading. It has a low starting deposit, works in the browser, and gives you a choice between automated and manual trading.',
-        'The main thing to remember is that no AI can remove risk. Start small, set your limits, and only trade money you can afford to lose.',
-      ],
+      image: {
+        src: '/images/lavandbit/screen-analysis.webp',
+        width: 1600,
+        height: 760,
+        alt: 'A tablet on a desk showing an open price chart',
+      },
     },
   ],
+
   faq: {
-    title: 'Lavandbit Review FAQs',
+    title: 'Review: Common Questions',
     items: [
       {
         q: 'Is Lavandbit A Scam?',
-        a: 'Lavandbit is a technology platform, not a broker. It does not hold client funds and it does not promise returns. To stay safe, only use this website, and never share your password or give anyone remote access to your computer.',
+        a: 'Lavandbit is a technology platform. It does not promise fixed returns, and it says plainly on this site that trading carries risk. The fair question is not whether a platform is a scam in the abstract, but whether it behaves honestly when you test it. Start with the smallest amount it accepts, request a withdrawal, and judge what happens.',
       },
       {
-        q: 'Is Lavandbit Legit?',
-        a: 'The most reliable way to judge any platform is to test it. Start with the smallest deposit it accepts, request a withdrawal, and see how it is handled before you commit more.',
+        q: 'Why Does This Review Not Have A Star Rating?',
+        a: 'Because the company selling the product would be the one awarding it. There is no independent score behind a rating like that, so there is not one here.',
       },
       {
-        q: 'How Much Do I Need To Start With Lavandbit?',
+        q: 'How Much Do I Need To Start?',
         a: 'The minimum deposit is AU$250. Registration is free.',
       },
       {
-        q: 'Can I Withdraw My Money From Lavandbit?',
-        a: 'Yes. You can request a withdrawal from your dashboard at any time. How quickly one is processed depends on the account you hold and its terms, so read those before you deposit.',
+        q: 'Can I Withdraw My Money?',
+        a: 'Yes. You request a withdrawal from your dashboard at any time. How quickly one is processed depends on the account you hold and its terms, so read those before you deposit rather than after.',
       },
       {
-        q: 'Is Lavandbit Available Outside Australia?',
-        a: 'No. Lavandbit currently serves Australian users only.',
+        q: 'Can I Use Lavandbit Outside Australia?',
+        a: 'No. Lavandbit is built for Australian users.',
       },
       {
         q: 'Does Lavandbit Guarantee Profits?',
-        a: 'No. AI helps with speed and analysis, but all trading carries risk of loss.',
+        a: 'No, and no honest platform does. AI improves the speed and the consistency of the analysis. It cannot remove the risk of loss.',
       },
     ],
   },
+
   cta: {
-    title: 'Ready When You Are',
-    text: 'Registration is free and takes under 2 minutes. Nothing trades until you set your rules, and you can stop at any point.',
+    title: 'Decided You Want A Look?',
+    text: 'Registration is free and takes about two minutes. Nothing trades until you have set your own rules, and you can stop at any point.',
     label: 'Create My Free Account',
     scroll: '#register',
   },
+
   related: [
-    { label: 'How Lavandbit Works', text: 'The four steps, and what the AI does behind them.', href: '/how-it-works' },
-    { label: 'Risk Management Tools', text: 'The limits that keep the AI inside your comfort zone.', href: '/risk-management-tools' },
-    { label: 'Risk Disclosure', text: 'The downside, written plainly.', href: '/risk-disclosure' },
+    {
+      label: 'How Lavandbit Works',
+      text: 'The whole process, from sign up to your first trade.',
+      href: '/how-it-works',
+    },
+    {
+      label: 'Why Invest With Lavandbit?',
+      text: 'What AI assisted trading changes, and what it does not.',
+      href: '/why-invest',
+    },
+    {
+      label: 'Risk Disclosure',
+      text: 'The downside, written so it can be understood.',
+      href: '/risk-disclosure',
+    },
   ],
 }
