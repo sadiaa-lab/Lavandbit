@@ -22,13 +22,18 @@
          stays visible. -->
     <script>document.documentElement.classList.add('js')</script>
 
-    <!-- The three faces, fetched while the document is still parsing rather
+    <!-- Two of the three faces are preloaded, and the third is not. The mono
+         face carries eyebrows and small labels only; preloading it put 31KB
+         of font ahead of Manrope in the queue, and Manrope sets the hero lede,
+         which is the largest contentful paint on every page. Monoswap after
+         load is invisible next to that.
+
+         The three faces, fetched while the document is still parsing rather
          than after the CSS has been read and the first text laid out. They
          are self hosted, so this opens no connection the privacy policy does
          not already account for. -->
     <link rel="preload" href="/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin />
 
     <!-- Google Analytics is the only third party host this site contacts, and
          the privacy policy says so in section 3. The preconnect is here

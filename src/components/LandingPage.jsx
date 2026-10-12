@@ -78,6 +78,7 @@ function Prose({ s, mark, flip, short }) {
         width={s.image.width}
         height={s.image.height}
         loading="lazy"
+        fetchPriority="low"
         decoding="async"
       />
     </figure>
@@ -188,6 +189,7 @@ function Table({ s, flip }) {
               width={s.image.width}
               height={s.image.height}
               loading="lazy"
+              fetchPriority="low"
               decoding="async"
             />
             </figure>
@@ -263,6 +265,7 @@ function Feature({ s, flip }) {
               width={s.image.width}
               height={s.image.height}
               loading="lazy"
+              fetchPriority="low"
               decoding="async"
             />
             {s.image.caption ? <figcaption>{s.image.caption}</figcaption> : null}

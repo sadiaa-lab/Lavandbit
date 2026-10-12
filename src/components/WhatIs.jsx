@@ -22,6 +22,7 @@ export default function WhatIs() {
               width={WHAT_IS.image.width}
               height={WHAT_IS.image.height}
               loading="lazy"
+              fetchPriority="low"
               decoding="async"
             />
             {WHAT_IS.image.sample ? <span className="shot__chip">Sample screen</span> : null}

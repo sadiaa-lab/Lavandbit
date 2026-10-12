@@ -45,6 +45,7 @@ export default function HowItWorks() {
               width={HOW_IT_WORKS.image.width}
               height={HOW_IT_WORKS.image.height}
               loading="lazy"
+              fetchPriority="low"
               decoding="async"
             />
             {HOW_IT_WORKS.image.sample ? <span className="shot__chip">Sample screen</span> : null}

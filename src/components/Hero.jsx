@@ -26,10 +26,12 @@ export default function Hero() {
       <div className="hero__media" aria-hidden="true">
         <img
           src={HERO.image.src}
+          srcSet={HERO.image.srcSet}
+          sizes={HERO.image.sizes}
           alt=""
           width={HERO.image.width}
           height={HERO.image.height}
-          fetchPriority="high"
+          fetchPriority="low"
           decoding="async"
         />
       </div>

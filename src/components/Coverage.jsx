@@ -30,6 +30,7 @@ export default function Coverage() {
                   width={720}
                   height={540}
                   loading="lazy"
+                  fetchPriority="low"
                   decoding="async"
                 />
               </div>

@@ -171,11 +171,6 @@ export const seo = {
     robots: 'index, follow, max-image-preview:large, max-snippet:-1',
     canonical: `${SITE}/`,
     ogImageAlt: 'Lavandbit, an AI trading platform built for Australians',
-    // The image the hero loads before anything else, so it can be fetched
-    // while the document is still parsing. Homepage only: no other page
-    // shows it, and a preload for an image a page does not use is a wasted
-    // round trip.
-    preloadImage: '/images/lavandbit/hero-market.webp',
     schema: [
       organization,
       website,

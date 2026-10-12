@@ -39,7 +39,18 @@ export const HERO = {
   secondaryCta: { label: 'See How It Works', scroll: '#how-it-works' },
   // The photograph behind the band. Decorative: it is a backdrop, so it is
   // hidden from assistive technology rather than described.
-  image: { src: '/images/lavandbit/hero-market.webp', width: 1600, height: 900 },
+  //
+  // Two widths, because this is a full bleed band and a phone does not need
+  // the desktop file. It is blurred and scrimmed in CSS on top of that, so
+  // the smaller cut is indistinguishable from the larger one.
+  image: {
+    src: '/images/lavandbit/hero-market.webp',
+    srcSet:
+      '/images/lavandbit/hero-market-640.webp 640w, /images/lavandbit/hero-market.webp 1200w',
+    sizes: '100vw',
+    width: 1200,
+    height: 675,
+  },
   // The short caution under the form. The form sits in the hero, above the
   // full risk band, so the downside has to be within a glance of the button
   // rather than a screen and a half away.

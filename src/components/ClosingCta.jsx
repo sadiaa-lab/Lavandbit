@@ -23,6 +23,7 @@ export default function ClosingCta() {
           width={CLOSING.image.width}
           height={CLOSING.image.height}
           loading="lazy"
+          fetchPriority="low"
           decoding="async"
         />
       </div>

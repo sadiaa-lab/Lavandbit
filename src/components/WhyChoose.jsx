@@ -30,6 +30,7 @@ export default function WhyChoose() {
               width={WHY_CHOOSE.image.width}
               height={WHY_CHOOSE.image.height}
               loading="lazy"
+              fetchPriority="low"
               decoding="async"
             />
           </li>
