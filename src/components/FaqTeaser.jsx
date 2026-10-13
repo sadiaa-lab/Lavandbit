@@ -26,16 +26,22 @@ export default function FaqTeaser() {
               The questions people ask before they sign up, answered the way we would answer them
               on the phone.
             </p>
-            <div className="faq-teaser__more">
+          </div>
+
+          {/* The button sits under the questions, not beside the heading.
+              A reader reaches the end of the list, wants more, and finds the
+              way there - asking before they have read anything is the wrong
+              order. */}
+          <div>
+            <div className="reveal">
+              <FaqAccordion items={FAQ_TEASER.items} compact />
+            </div>
+            <div className="faq-teaser__more reveal">
               <a className="btn btn--ghost" href={FAQ_TEASER.cta.href}>
                 {FAQ_TEASER.cta.label}
                 <ArrowRight size={16} />
               </a>
             </div>
-          </div>
-
-          <div className="reveal">
-            <FaqAccordion items={FAQ_TEASER.items} compact />
           </div>
         </div>
       </div>

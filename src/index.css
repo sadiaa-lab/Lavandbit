@@ -292,7 +292,10 @@ p { text-wrap: pretty; }
    the edge instead of wrapping. Below 420px the label wraps and a long CTA
    takes the full width, which is the shape it wants on a phone anyway. */
 @media (max-width: 420px) {
-  .btn { white-space: normal; text-align: center; }
+  /* No white-space override here: a label that wraps mid sentence reads as a
+     broken button. Labels are kept short enough to fit, and the font size
+     steps down on the narrowest phones instead. */
+  .btn { text-align: center; }
   .hero__actions .btn,
   .closing__actions .btn,
   .thanks__actions .btn,
@@ -582,10 +585,18 @@ p { text-wrap: pretty; }
    easier to read at that size. */
 @media (max-width: 560px) {
   .hero__quick { display: grid; width: 100%; }
-  /* Full width bars, so the label wraps rather than being held on one line:
-     with nowrap the longest pill sets the column's min-content width, which
-     is what pushed the whole hero past a 320px phone. */
-  .hero__quick li { justify-content: center; white-space: normal; }
+  .hero__quick li { justify-content: center; }
+}
+
+/* The narrowest phones, 320 and 360 wide. The pills and the buttons hold one
+   line at every width now, which is what the operator asked for, so the type
+   steps down instead of the labels wrapping mid sentence. Without this the
+   longest pill, "Free registration in under 2 minutes", set the width of the
+   hero column and pushed the whole band past a 320px screen. */
+@media (max-width: 380px) {
+  .hero__quick li { font-size: 12.5px; padding: 7px 11px; }
+  .btn { font-size: 14.5px; padding: 13px 18px; }
+  .btn--lg { font-size: 15.5px; padding: 15px 22px; }
 }
 
 /* One column below the tablet width: the pitch first, then the form, so a
@@ -944,6 +955,14 @@ p { text-wrap: pretty; }
    each; under that they stack. */
 @media (max-width: 820px) {
   .modes__grid { grid-template-columns: 1fr; }
+}
+
+/* The narrowest phones stack the whole card: icon, then the heading, then the
+   text, then the tag. Side by side at 320px the copy column had about 200px
+   to work in and the heading broke over three lines. */
+@media (max-width: 420px) {
+  .mode-row { grid-template-columns: 1fr; gap: 10px; }
+  .mode-row__tag { margin-top: 6px; }
 }
 
 /* =========================================================

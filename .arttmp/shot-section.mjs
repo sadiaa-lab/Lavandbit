@@ -11,6 +11,7 @@ const out = process.argv[3] || 'C:/Users/tazee/AppData/Local/Temp/lavx/section.p
 // the route without one ('about', not '/about') and the slash is added here.
 // Git Bash rewrites a leading slash into a Windows path, so the caller passes
 // the route without one ('about', not '/about') and the slash is added here.
+const viewportWidth = Number(process.argv[5] || 1440)
 const routeArg = (process.argv[4] || '').split('/').filter(Boolean).pop() || ''
 const pathname = '/' + routeArg
 
@@ -35,6 +36,12 @@ const send = (method, params = {}) => new Promise((resolve) => { const i = ++id;
 const evaluate = async (expr) => (await send('Runtime.evaluate', { expression: expr, returnByValue: true, awaitPromise: true })).result?.value
 
 await send('Page.enable')
+await send('Emulation.setDeviceMetricsOverride', {
+  width: viewportWidth,
+  height: 1000,
+  deviceScaleFactor: 1,
+  mobile: viewportWidth < 900,
+})
 await send('Page.navigate', { url: BASE + pathname })
 await wait(2500)
 // Slow scroll through the whole page so every lazy image starts loading.
