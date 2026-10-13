@@ -432,9 +432,13 @@ p { text-wrap: pretty; }
   box-shadow: 0 10px 24px -12px rgba(240, 180, 41, 0.7);
 }
 
+/* The panel is a sibling of the header's container rather than inside it, so
+   it carries its own side padding. Without it every link sat flush against
+   the screen edge, and the button spanned the full width with no margin. The
+   1.25rem matches what .container leaves on each side. */
 .mobile-nav {
   display: none;
-  padding: 12px 0 26px;
+  padding: 12px 1.25rem 26px;
   border-top: 1px solid rgba(255, 255, 255, 0.1);
   background: var(--primary-deep);
 }
@@ -453,6 +457,10 @@ p { text-wrap: pretty; }
 @media (max-width: 940px) {
   .site-nav { display: none; }
   .site-header__toggle { display: inline-flex; }
+  /* The nav is what pushes the actions to the right on a wide screen, and it
+     is hidden here, so the toggle sat in the middle of the header until this
+     took over the job. */
+  .site-header__actions { margin-left: auto; }
   .site-header__actions .btn { display: none; }
   .mobile-nav { display: none; }
 }
