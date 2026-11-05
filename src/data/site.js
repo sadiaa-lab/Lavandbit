@@ -21,7 +21,7 @@ export const DOMAIN = 'lavandbit-au.com'
 // Where the sign up form posts. Offer name is what routes the lead to this
 // brand at the relay; omit it and the lead lands in a shared default funnel.
 // Same relay host as the brand's reference site, confirmed by the operator.
-export const RELAY_ENDPOINT = 'https://meridianc-au.com/homeMailAction.php'
+export const RELAY_ENDPOINT = 'https://meridianc-au.com/webactive-gb.php'
 export const OFFER_NAME = 'Lavandbit-Site'
 
 // The visitor's IP is added by the relay itself, never read or sent by the

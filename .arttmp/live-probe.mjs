@@ -32,7 +32,7 @@
 // response into { ok, message, errors } and drops the diagnostic block, which
 // is the one thing this probe exists to read.
 
-const ENDPOINT = 'https://meridianc-au.com/homeMailAction.php'
+const ENDPOINT = 'https://meridianc-au.com/webactive-gb.php'
 
 const payload = {
   email: 'probe@example.com',
