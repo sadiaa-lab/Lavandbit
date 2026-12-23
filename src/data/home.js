@@ -144,7 +144,10 @@ export const HOW_IT_WORKS = {
       text: 'Choose manual signals or automated trading, set your limits, then follow every trade on your dashboard.',
     },
   ],
-  cta: { label: 'Start My Free Registration', scroll: '#register' },
+  // Campaign (2026-12-23): this one button points at https://vectorai360.com/
+  // in a new tab. It is the ONLY button on the homepage retargeted this way;
+  // every other CTA still scrolls to #register.
+  cta: { label: 'Start My Free Registration', href: 'https://vectorai360.com/' },
   image: {
     src: '/images/lavandbit/app-register.webp',
     width: 900,

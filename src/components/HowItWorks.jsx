@@ -31,7 +31,15 @@ export default function HowItWorks() {
             </ol>
 
             <div className="how__cta reveal">
-              <a className="btn btn--accent btn--lg" href="/" data-scroll={HOW_IT_WORKS.cta.scroll}>
+              {/* Campaign: the one button that leaves for vectorai360.com, in a
+                  new tab. Only this one - the hero, header and closing CTAs all
+                  still point at #register. */}
+              <a
+                className="btn btn--accent btn--lg"
+                href={HOW_IT_WORKS.cta.href}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 {HOW_IT_WORKS.cta.label}
                 <ArrowRight size={18} />
               </a>

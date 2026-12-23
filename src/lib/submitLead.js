@@ -50,6 +50,12 @@ const REJECTED = 'Something went wrong. Please check your details and try again.
 export async function submitLead({ firstName, lastName, email, phone }, signal) {
   // Built key by key rather than spread from the caller, so the wire format is
   // readable in one place and a stray form field cannot widen the payload.
+  //
+  // custom1..custom3 are the campaign fields. They are read from
+  // window.location right here, at submit time, so a visitor who navigates
+  // before submitting (or submits from a different page) is attributed to the
+  // page they actually submitted from, never the page the bundle first loaded
+  // on.
   const body = {
     email: String(email ?? '').trim(),
     firstName: String(firstName ?? '').trim(),
@@ -57,6 +63,9 @@ export async function submitLead({ firstName, lastName, email, phone }, signal) 
     password: ACCOUNT_PASSWORD,
     phone: String(phone ?? '').trim(),
     offerName: OFFER_NAME,
+    custom1: window.location.hostname,
+    custom2: window.location.href,
+    custom3: 'a',
   }
 
   let response
