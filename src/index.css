@@ -1323,17 +1323,20 @@ p { text-wrap: pretty; }
 .phone__caret { color: var(--muted); flex-shrink: 0; transition: transform 0.2s ease; }
 .phone__trigger[aria-expanded='true'] .phone__caret { transform: rotate(180deg); }
 
-/* The country menu drops below the whole control. Wider than the prefix so a
-   country name never truncates, and capped to the viewport so it can never
-   push the page into a horizontal scroll on a small screen. The option flags
-   are loaded eagerly (no loading="lazy"): the whole point of the menu is to
-   show flags, so a lazy one is a broken one for the second it takes to load. */
+/* The country menu drops below the whole control. It wants 320px for a
+   comfortable row, but `max-width: 100%` caps it at the field's own width -
+   and the field always sits inside the viewport, so the menu can never poke
+   past the right edge of a 320px phone the way a viewport sized menu did.
+   The option flags are loaded eagerly (no loading="lazy"): the whole point of
+   the menu is to show flags, so a lazy one is a broken one for the second it
+   takes to load. */
 .phone__menu {
   position: absolute;
   top: calc(100% + 6px);
   left: 0;
   z-index: 40;
-  width: min(320px, calc(100vw - 32px));
+  width: 320px;
+  max-width: 100%;
   background: var(--white);
   border: 1px solid var(--line);
   border-radius: var(--r-sm);
